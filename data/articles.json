@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-01T21:53:53.824Z",
+  "generatedAt": "2026-12-02T00:08:21.972Z",
   "lookbackDays": 14,
-  "count": 323,
+  "count": 319,
   "categoryCounts": {
-    "politics": 179,
-    "security": 54,
+    "politics": 176,
     "international": 17,
     "economy": 60,
+    "security": 53,
     "bismayah": 13
   },
   "collectionRun": {
@@ -170,150 +170,6 @@
         "ruleWeight": 0.6,
         "aiModel": "gpt-5.6-luna",
         "aiReportPriority": "MUST_INCLUDE",
-        "aiReasonKo": "",
-        "aiBreakdown": null
-      }
-    },
-    {
-      "schemaVersion": "1.0",
-      "articleId": "discovery-v1sti-40W9oDnk2o20orprB5",
-      "keywordId": "international-iran-001",
-      "category": "security",
-      "priority": 95,
-      "queryArabic": "إيران العراق عقوبات نفوذ أمن",
-      "requiredTerms": [
-        "العراق"
-      ],
-      "optionalTerms": [
-        "إيران",
-        "عقوبات",
-        "الفصائل",
-        "النفوذ الإيراني",
-        "الحدود"
-      ],
-      "excludedTerms": [
-        "مباراة",
-        "مسلسل"
-      ],
-      "originalTitleArabic": "ماذا قال رضائي عن الزيدي؟ مستشار الأمن القومي يروي كواليس ما دار مع كبار إيران",
-      "sourceArabic": "الترا العراق",
-      "sourceHomepage": "https://ultrairaq.ultrasawt.com",
-      "publishedAt": "2026-12-01T20:43:11.000Z",
-      "descriptionArabic": "ماذا قال رضائي عن الزيدي؟ مستشار الأمن القومي يروي كواليس ما دار مع كبار إيران الترا العراق",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi3gVBVV95cUxNQ01WQ1hQNHdoY1JjM1dfcTdQMUxsOEVqM1dCQWpXa1pDVlJqX3FwRXNlYUswUkNHUFZjQ2k0SUJfai1hYXlhOUVXLUFleElUeGhtc3RwSWM5S1dUelExMFNaSkt0Y0l4aDJVRUd3bEoySDVONlEyaS1QOXJ3RGJOaXZTWm02ZExGV2RHUzJ0WkNrV0QwVUFaN2wtRWlDY25MaUQtQTUzaTFZcDJVLUg1dENLYjBfZ3dlOVVuRzkybkstOUVWMUdUalBuVE1XOTVQQmg0dDhJUER6V2hyZlBFczk4MGdHakpKSWxGX0daLVgxaEU4NDNGOUdnVVd4anBDZkxJUWtkQ3MwbVM1UTVUY0IwR1pLZjNUN3l0MnctaFdrd2U3N1ozbko3N0FiQ0UyOVNqckd1Qm8xU2Jyd1BReG5jZTRUc0ZEZEtCYlFOX0kycFdoUDFnVE5VV2pDVDNwY210Y0NUWHRqRTh0NW1pXzVOOFNWazJhTlNFZzVROE82SGNTZTlwbjBpTXlUd0R6aEdickxkdGVBNXg1RFNMd2hGTWJDYy0xMHdmVV9pSklia2RadHJBN0xoSmhMN2ppdURhM19EaUZFbUFZUFVMWGlPanJ5WGhnc2daSUtjUEdPaWNBTEswbUJlUE9HX3o4RWVfUkYwdkNmd01hN0RBeGZ5eHVzY1ZIMHFFMUMxSjVoTnpxZFNLTmlibGtyRV9icVBhaUEzX0JyNGNzTERTSHByRGtaLTlVVG0xcU5ueVk4SWxCSG9QVXdXTkg0S0V6NC1vMlZEYnAwRTlHRVI3ZXNPelRRU052VWpPcENrelU5WExZSUExUGxQV2hRTUtZamxweDNjem9uV1doY1lzdnVkWm15alJNcHRDTzE4YW03OHEtdElvTnRsWl80aG0zeWZmcmZoQ0w3bHFmLXpuVlRCeFBEV0prZkZyenVCTEhJR0MxeExiSXNGbkZVQQ?oc=5",
-      "articleUrl": "https://ultrairaq.ultrasawt.com/%D9%85%D8%A7%D8%B0%D8%A7-%D9%82%D8%A7%D9%84-%D8%B1%D8%B6%D8%A7%D8%A6%D9%8A-%D8%B9%D9%86-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A%D8%9F-%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A-%D9%8A%D8%B1%D9%88%D9%8A-%D9%83%D9%88%D8%A7%D9%84%D9%8A%D8%B3-%D9%85%D8%A7-%D8%AF%D8%A7%D8%B1-%D9%85%D8%B9-%D9%83%D8%A8%D8%A7%D8%B1-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86/%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9",
-      "discoveryMethod": "google-news-rss",
-      "language": "ar",
-      "discoveryStatus": "DISCOVERED",
-      "urlStatus": "RESOLVED",
-      "contentStatus": "FULL_TEXT",
-      "officialSource": false,
-      "sourceReliability": "PUBLISHER",
-      "errorCode": null,
-      "discoveredAt": "2026-12-01T21:41:20.664Z",
-      "urlRecoveryMethod": null,
-      "titleSimilarity": null,
-      "urlResolutionMethod": "GOOGLE_NEWS_BATCHEXECUTE",
-      "resolvedAt": "2026-12-01T21:41:36.150Z",
-      "canonicalUrl": "https://ultrairaq.ultrasawt.com/%D9%85%D8%A7%D8%B0%D8%A7-%D9%82%D8%A7%D9%84-%D8%B1%D8%B6%D8%A7%D8%A6%D9%8A-%D8%B9%D9%86-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A%D8%9F-%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A-%D9%8A%D8%B1%D9%88%D9%8A-%D9%83%D9%88%D8%A7%D9%84%D9%8A%D8%B3-%D9%85%D8%A7-%D8%AF%D8%A7%D8%B1-%D9%85%D8%B9-%D9%83%D8%A8%D8%A7%D8%B1-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86/%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9",
-      "pagePublishedAt": "2026-12-01T20:43:11.000Z",
-      "originalTextArabic": "تحدّث مستشار الأمن القومي العراقي، قاسم العبودي، عن كواليس زيارته إلى العاصمة الإيرانية طهران، وتفاصيل الحوارات مع المسؤولين الإيرانيين هناك، والملفات التي تمت مناقشتها، بينما نقل وجهة نظر الجانب الإيراني إزاء قرارات رئيس الوزراء علي الزيدي الرامية إلى إيقاف تهريب النفط وضبط الحدود. العبودي وفي حوار تلفزيوني تابعه \"الترا عراق\"، أكّد أن زيارته إلى إيران، \"كانت بتوجيه من الزيدي، للقاء المسؤولين الإيرانيين\"، بينما أشار إلى أن \"الزيدي حمّله رسائل شفوية للمسؤولين الإيرانيين دون وجود رسالة مكتوبة بخطّ اليد\". وأشار العبودي، إلى \"حفاوة استقبال\" أبداها كبار المسؤولين الإيرانيين، وقال: \"تحدثت مع محسن رضائي وعباس عراقجي، وكان هناك اجتماع على هامش اللجنة الأمنية المشتركة بين إيران والعراق\".\n\nوأوضح العبودي، أنّ مباحثاته مع المسؤولين الإيرانيين، تمحورت حول \"طبيعة العلاقة والوضع الراهن في المنطقة\"، مبينًا أن \"المسؤولين الإيرانيين عبّروا عن دعمهم لإجراءات رئيس الحكومة العراقية علي الزيدي في إطار بسط نفوذ الدولة والقضاء على التهريب ومكافحة الفساد وضبط الحدود\".\n\nوأكّد العبودي، أنّه أوضح للإيرانيين أن \"المستقبل بيد الدولة العراقية بالنسبة للسلطة والسلاح\"، فيما لمس \"تحسّسًا لدى الجانب الإيراني من قضية ضبط المنافذ\".\n\nوقال العبودي، \"شرحنا للإيرانيين أن قضية إغلاق المنافذ غير مقصود بها مضايقة إيران، بدليل إغلاق منافذ مع سوريا أيضًا، كما أبلغنا الإيرانيين أن علاقتنا مع أميركا مهمة ومصيرية للشعب العراقية\".\n\nوتناول العبودي أيضًا، الهجمة الإعلامية الإيرانية المتمثلة بالمقال الصحفي الذي شبّه الزيدي بصدام حسين، وقال إنّ \"هناك عشرات الصحف في إيران، وبعضها يدار من قبل معارضين. الصحيفة الإيرانية التي أطلقت المقال غير رسمية، ومقالها لا يعبّر عن وجهة نظر الحكومة الإيرانية مع العراق\".\n\nاقرأ/ي أيضًا: 10 نماذج تلخّص الهجمة على العراق.. ماذا يدور في الصفحات الإيرانية؟\n\nوأضاف مستشار الأمن القومي، \"إيران غير راضية على مقال الصحيفة\"، مؤكدًا أنّ إيرانيين \"يتعاملون مع الحكومة العراقية ورئيس وزرائها علي الزيدي كخط أحمر، ويرفضون التجاوز على رئيس الحكومة العراقية\".\n\nونقل العبودي أنّ أمين المجلس الأعلى للأمن القومي في إيران محسن رضائي وصف رئيس الوزراء علي الزيدي \"بالشخص الجيد \"، وقال إنّه \"يستحق مكانته\" وإن \"إيران تثق به\".\n\nوتطرق العبودي كذلك إلى الأزمة بين المركز وكردستان، مؤكدًا أنّ \"الزيدي لم يتطرق إلى إدخال قوات من الجيش العراقي إلى إقليم كردستان، وليس لديه عداء تجاه الكرد\". وأضاف، \"أغلب النفط العراقي المنهوب يهرب عبر إقليم كردستان\"، بينما أشار إلى أن \"الوجود التركي في العراق سينتهي خلال الأيام القادمة\". العبودي ختم حديث بتأكيد \"وجود جماعات مسلّحة على طول الشريط الحدودي مع إيران وتركيا، وأن الأمر سينتهي قريبًا\".\n\nوكان مصدر تحدّث لـ\"الترا عراق\"، عن أن \"زيارة مستشار الأمن القومي قاسم العبودي إلى طهران جاءت حاملة لرسائل من بغداد بأن الحملة الحكومية لإغلاق المعابر غير الرسمية وتنظيم الإجراءات لدخول البضائع بين الحين والآخر بين البلدين هو إجراء لفرض سلطة الدولة العراقية، وليس انخراطًا في الحصار الأميركي\".\n\nوأوضح أن \"إيران كانت قد فهمت إجراءات الحكومة الاتحادية تجاه منافذ إقليم كردستان بأنها ضغوطات أميركية لمعاقبة سلطات الإقليم على عدم إيصال شحنات السلاح الأميركي لأحزاب المعارضة إبان التصعيد العسكري الأميركي والإسرائيلي ضد إيران، ولذلك تم تصحيح فكرة وآليات الإجراءات الدستورية بضبط المنافذ الدولية\".\n\nولفت إلى أن \"الوفد الأمني العراقي أوصل للمسؤولين الإيرانيين ضرورة التعاون في ضبط الحدود ومنع عمليات التهريب، كما أكد أن السلطات الاتحادية العراقية ملتزمة بضبط جماعات المعارضة وفقًا للاتفاق الموقع بين بغداد وأربيل وطهران، فضلًا عن منع استخدام الاراضي العراقية للاعتداء على الأراضي الإيرانية\".\n\nوأضاف، أن \"ما يحصل في تنظيم الحركة في المنافذ الرسمية مع إيران، إضافة لغلق المعابر غير الرسمية، يعتبر أقل ضررًا مما حصل سابقًا في حركة الطيران بين البلدين، الذي تحدد ضمن العقوبات الأميركية باستثناء مطار النجف فقط\".\n\nوأشار إلى أن \"إيران لا تريد أن يكون العراق وحكومة علي الزيدي أداة ضمن أدوات ممارسة الضغط الأميركي عليها كما يجري مع باكستان وطاجكستان وتركيا أيضًا\".\n\nوأعلنت مستشارية الأمن القومي العراقية، الأحد 29 تشرين الثاني/ نوفمبر 2026، كواليس اجتماع لجنة الاتفاق الأمني المشترك بين العراق وإيران، وذلك بحضور مستشار الأمن القومي قاسم العبودي الذي أجرى زيارة إلى طهران على رأس وفد أمني رفيع.\n\nوذكرت المستشارية في بيان تلقته \"الترا عراق\"، أن \"لجنة الاتفاق الأمني المشترك بين العراق وإيران، عقدت اجتماعها في طهران، بحضور وفدَي الجانبين العراقي والإيراني\".\n\nوناقش الاجتماع الذي حضره مستشار الأمن القومي قاسم العبودي على رأس وفد أمني رفيع، وفق البيان، \"تنفيذ الاتفاق الأمني المشترك بين البلدين، وملف ضبط الحدود المشتركة وتأمينها، فضلًا عن بحث استمرار التعاون والتنسيق في مجال مكافحة الإرهاب وتبادل المعلومات الأمنية ومكافحة المخدرات والجريمة المنظمة والتهريب، إلى جانب تنظيم عمل المنافذ الحدودية وتسهيل حركة التجارة والمسافرين، وتعزيز التعاون الاقتصادي والتجاري بين البلدين\".\n\nوشهد الاجتماع تأكيدًا على \"استمرار الحوار وعمل اللجان المشتركة بين البلدين، وأهمية التنسيق بشأن الأوضاع الأمنية في المنطقة، وألا تكون أراضي البلدين وأجواؤهما منطلقًا للاعتداء على دول الجوار\".\n\nوفي 20 تشرين الأول/أكتوبر 2025، اتفق العراق وإيران، على تشكيل لجنة ميدانية مشتركة لمتابعة تنفيذ بنود الاتفاق الأمني الموقع بين البلدين، وذلك في ختام اجتماع أمني رفيع المستوى عقد في العاصمة الإيرانية طهران وقتها.\n\nوكان ذلك بعد أن رعى رئيس الوزراء السابق، محمد السوداني، في آب/أغسطس 2025، توقيع مذكرة تفاهم أمنية مشتركة تتعلق بالتنسيق الأمني للحدود بين العراق وإيران بحضور أمين المجلس الأعلى للأمن القومي الإيراني، علي لاريجاني، الذي قتل في غارة جوية.",
-      "sourceHost": "ultrairaq.ultrasawt.com",
-      "contentChars": 5117,
-      "arabicRatio": 1.0204,
-      "relevanceNote": "카테고리 전용 검증 미적용",
-      "fetchedAt": "2026-12-01T21:43:51.228Z",
-      "translation": {
-        "status": "COMPLETED",
-        "translationStatus": "COMPLETED",
-        "pipelineVersion": "FULL_TRANSLATION_V1",
-        "method": "ARABIC_TITLE_AND_FULL_TEXT_TO_KOREAN",
-        "sourceContentHash": "93e3ad77caa4638821ace0a42bb84e3d5144b275631967a4731f764d60014fa7",
-        "sourceChars": 5117,
-        "translatedChars": 3093,
-        "fullTranslationGenerated": true,
-        "glossaryVersion": "2026-08-04.1",
-        "glossaryHash": "9af558a5c71f91db253a",
-        "preferredTermsSignature": "6539565a29b7261f79e5",
-        "preferredTermsApplied": [
-          "나자프",
-          "바그다드",
-          "아르빌"
-        ],
-        "model": "gpt-5.6-luna",
-        "chunkCount": 1,
-        "generatedAt": "2026-12-01T21:50:08.910Z",
-        "titleKo": "자이디에 대해 레자이는 무엇이라고 말했나? 국가안보보좌관이 이란 고위 당국자들과 나눈 이야기의 뒷얘기를 전하다",
-        "fullTextKo": "이라크 국가안보보좌관 카심 알아부디는 이란 수도 테헤란 방문의 뒷얘기와 현지 이란 당국자들과 나눈 대화의 세부 내용, 논의된 현안들을 전했다. 그러면서 석유 밀수를 중단하고 국경을 통제하려는 알리 자이디 총리의 결정에 대한 이란 측의 견해도 전달했다. 알아부디는 얼트라 이라크가 시청한 텔레비전 대담에서 자신의 이란 방문은 \"자이디의 지시에 따라 이란 당국자들을 만나기 위한 것이었다\"고 확인했다. 이어 \"자이디는 이란 당국자들에게 전달할 구두 메시지를 맡겼으며, 자필 서신은 없었다\"고 밝혔다. 알아부디는 이란 고위 당국자들이 \"환대해 주었다\"고 언급하며 말했다. \"모흐센 레자이와 압바스 아락치를 만났고, 이란과 이라크 공동안보위원회를 계기로 회의도 열렸다.\"\n\n알아부디는 이란 당국자들과의 협상이 \"관계의 성격과 현재 역내 상황\"을 중심으로 진행됐다고 설명했다. 그러면서 \"이란 당국자들은 국가의 영향력을 확대하고 밀수를 근절하며 부패를 척결하고 국경을 통제하는 틀에서 이라크 정부 수반 알리 자이디의 조치를 지지한다고 밝혔다\"고 설명했다.\n\n알아부디는 \"권력과 무기에 관한 미래는 이라크 국가의 손에 있다\"는 점을 이란 측에 설명했다고 확인했다. 한편 그는 \"이란 측이 국경 통관 지점 통제 문제에 민감하게 반응하는 것\"을 감지했다고 말했다.\n\n알아부디는 말했다. \"우리는 이란 측에 통관 지점을 폐쇄하는 문제는 이란을 곤란하게 하려는 것이 아니라고 설명했다. 시리아와 연결된 통관 지점도 폐쇄했다는 사실이 그 증거다. 또한 우리는 이란 측에 미국과의 관계가 이라크 국민에게 중요하고 운명적인 문제라고 알렸다.\"\n\n알아부디는 자이디를 사담 후세인에 비유한 이란 언론의 공세와 관련된 신문 기고문도 언급했다. 그는 \"이란에는 수십 개의 신문이 있고, 그중 일부는 반대파들이 운영한다. 해당 기고문을 낸 이란 신문은 비공식 매체이며, 그 기고문은 이란 정부의 대이라크 견해를 대변하지 않는다\"고 말했다.\n\n함께 읽기: 이라크에 대한 공세를 요약한 10가지 사례, 이란 매체 지면에서는 무슨 일이 벌어지고 있나?\n\n국가안보보좌관은 이어 \"이란은 해당 신문 기고문에 만족하지 않는다\"고 말했다. 그러면서 이란인들은 \"이라크 정부와 그 총리 알리 자이디를 레드라인으로 여기며, 이라크 정부 수반을 모욕하는 것을 거부한다\"고 확인했다.\n\n알아부디는 이란 국가최고안보회의 서기 모흐센 레자이가 알리 자이디 총리를 \"좋은 사람\"이라고 평가했으며, 그가 \"자신의 지위에 걸맞은 사람\"이고 \"이란은 그를 신뢰한다\"고 말했다고 전했다.\n\n알아부디는 중앙정부와 쿠르디스탄 사이의 위기도 언급했다. 그는 \"자이디는 이라크군을 쿠르디스탄 지역에 투입하는 문제를 언급하지 않았으며, 쿠르드족에 대한 적대감도 없다\"고 확인했다. 이어 \"약탈된 이라크 석유의 대부분은 쿠르디스탄 지역을 거쳐 밀수된다\"고 말했다. 한편 그는 \"이라크 내 튀르키예의 주둔은 앞으로 며칠 안에 끝날 것\"이라고 밝혔다. 알아부디는 발언을 마치며 \"이란과 튀르키예 국경선 전체를 따라 무장 단체들이 존재하지만, 이 문제는 곧 끝날 것\"이라고 확인했다.\n\n앞서 한 소식통은 얼트라 이라크에 카심 알아부디 국가안보보좌관의 테헤란 방문은 \"비공식 통관 지점을 폐쇄하고 양국 간 물품 반입 절차를 때때로 정비하려는 정부의 조치는 이라크 국가의 권한을 확립하기 위한 것이며, 미국의 봉쇄에 동참하는 것이 아니라는 바그다드의 메시지를 전달하기 위한 것\"이라고 말했다.\n\n그는 \"이란은 연방정부가 쿠르디스탄 지역의 통관 지점에 취한 조치를, 미국과 이스라엘이 이란을 상대로 군사적 긴장을 고조시키던 시기에 쿠르디스탄 당국이 야당에 미국산 무기 수송품을 전달하지 않은 데 대해 해당 지역 당국을 처벌하려는 미국의 압박으로 이해하고 있었다. 이에 따라 국제 통관 지점을 통제하기 위한 헌법적 조치와 그 이행 방식에 대한 인식이 바로잡혔다\"고 설명했다.\n\n그는 \"이라크 안보 대표단은 이란 당국자들에게 국경 통제와 밀수 작전 방지를 위해 협력할 필요성을 전달했다. 또한 이라크 연방 당국은 바그다드와 아르빌, 테헤란 사이에 체결된 협정에 따라 반대 세력들을 통제하는 데 전념하고 있으며, 이라크 영토가 이란 영토를 공격하는 데 이용되는 것을 막을 것이라고 확인했다\"고 밝혔다.\n\n그는 이어 \"이란과의 공식 통관 지점에서 이동을 정비하고 비공식 통관 지점을 폐쇄하는 현재의 조치는, 미국의 제재에 따라 나자프 공항만을 예외로 두고 과거 양국 간 항공 운항에 가해졌던 조치보다 피해가 적다\"고 말했다.\n\n그는 \"이란은 이라크와 알리 자이디 정부가 파키스탄, 타지키스탄, 튀르키예에 대해서도 이뤄지고 있는 것처럼 미국이 이란에 압박을 행사하는 수단 가운데 하나가 되는 것을 원하지 않는다\"고 지적했다.\n\n이라크 국가안보보좌관실은 2026년 11월 29일 일요일, 고위급 안보 대표단을 이끌고 테헤란을 방문한 카심 알아부디 국가안보보좌관이 참석한 가운데 열린 이란과 이라크 공동안보협정위원회 회의의 뒷얘기를 공개했다.\n\n국가안보보좌관실은 얼트라 이라크가 입수한 성명에서 \"이란과 이라크 공동안보협정위원회가 이란과 이라크 양측 대표단이 참석한 가운데 테헤란에서 회의를 열었다\"고 밝혔다.\n\n성명에 따르면, 고위급 안보 대표단을 이끌고 참석한 카심 알아부디 국가안보보좌관이 함께한 회의에서는 \"양국 간 공동안보협정의 이행, 공동 국경 통제와 보안 확보 문제, 테러 대응과 안보 정보 교환, 마약 및 조직범죄와 밀수 척결 분야에서 협력과 조율을 계속하는 문제, 국경 통관 지점 운영 정비와 무역 및 여행객 이동 촉진, 양국 간 경제 및 무역 협력 강화\"가 논의됐다.\n\n회의에서는 \"양국 간 대화와 공동위원회 활동을 계속하고, 역내 안보 상황에 관해 조율하는 것이 중요하며, 양국의 영토와 영공이 인접국을 공격하는 출발점으로 이용되지 않도록 해야 한다\"는 점도 확인됐다.\n\n2025년 10월 20일, 이라크와 이란은 당시 이란 수도 테헤란에서 열린 고위급 안보회의를 마치며 양국이 체결한 안보협정 조항의 이행을 점검할 공동 현장위원회를 구성하기로 합의했다.\n\n이는 2025년 8월 당시 전임 총리 무함마드 알수다니가 이란 국가최고안보회의 서기 알리 라리자니가 참석한 가운데 이라크와 이란 간 국경 안보 조율에 관한 공동 안보 양해각서 체결을 주선한 뒤에 나온 조치였다. 알리 라리자니는 공습으로 사망했다."
-      },
-      "analysis": {
-        "status": "PENDING",
-        "category": "security",
-        "recommendation": "USER_REVIEW_REQUIRED",
-        "relevanceScore": null,
-        "recommendationReason": ""
-      },
-      "selection": {
-        "selected": false,
-        "reportSection": null,
-        "displayOrder": null,
-        "userNote": ""
-      },
-      "contentHash": "93e3ad77caa4638821ace0a42bb84e3d5144b275631967a4731f764d60014fa7",
-      "contentCheckedAt": "2026-12-01T21:43:51.228Z",
-      "contentChanged": false,
-      "categoryRouting": {
-        "from": "international",
-        "to": "security",
-        "reason": "이라크 직접 연관 양자 안보·군사·국경·테러 대응",
-        "locked": true,
-        "method": "STRICT_CATEGORY_GATE_V5"
-      },
-      "eventGroup": {
-        "groupId": "event-mVhlaCMvsFlCKpwwT7",
-        "representativeArticleId": "discovery-v1sti-40W9oDnk2o20orprB5",
-        "isRepresentative": true,
-        "memberCount": 1,
-        "duplicateCount": 0
-      },
-      "importance": {
-        "score": 52,
-        "stars": 2.5,
-        "ratingScale": "0.5_TO_5_STARS",
-        "level": "GENERAL",
-        "levelKo": "일반",
-        "reportStatus": "REFERENCE_ONLY",
-        "scoringMethod": "CATEGORY_RULES_STAR_V8",
-        "scoredAt": "2026-12-01T21:45:08.233Z",
-        "breakdown": {
-          "incidentDirectness": 13,
-          "location": 25,
-          "incidentScale": 3,
-          "siteSafety": 5,
-          "sourceReliability": 6
-        },
-        "reportPriority": "REFERENCE",
-        "categoryRelevance": "LOW",
-        "businessRelevance": "LOW",
-        "reasonKo": "해당 카테고리의 핵심성·규모·기관 권한·보고서 활용가치를 종합 평가함",
-        "scoringVersion": 9,
-        "scoreFingerprint": "8405ef93e46bd1fc0bac",
-        "ruleScore": 52,
-        "category": "security",
-        "categoryFloor": 0,
-        "categoryFloorRule": "NONE",
-        "categoryFloorReasonKo": "",
-        "businessFloor": 0,
-        "businessFloorRule": "NONE",
-        "businessFloorReasonKo": "",
-        "floorScore": 0,
-        "floorRule": "NONE",
-        "floorReasonKo": "",
-        "aiScore": null,
-        "aiWeight": 0,
-        "ruleWeight": 1,
-        "aiModel": null,
-        "aiReportPriority": null,
         "aiReasonKo": "",
         "aiBreakdown": null
       }
@@ -1446,149 +1302,6 @@
     },
     {
       "schemaVersion": "1.0",
-      "articleId": "discovery-zQI_C59AMuH7l6H5q6-O0JD4",
-      "keywordId": "international-us-001",
-      "category": "politics",
-      "priority": 96,
-      "queryArabic": "(الولايات المتحدة OR واشنطن) العراق انسحاب القوات",
-      "requiredTerms": [
-        "العراق"
-      ],
-      "optionalTerms": [
-        "انسحاب القوات",
-        "القوات الأميركية",
-        "التحالف الدولي",
-        "قاعدة عسكرية"
-      ],
-      "excludedTerms": [
-        "رياضة",
-        "فن"
-      ],
-      "originalTitleArabic": "\"على خطى صدام\"... نصّ المقال الإيراني الذي هاجم الزيدي وحُذف بعد نشره",
-      "sourceArabic": "مجلة المجلة",
-      "sourceHomepage": "https://www.majalla.com",
-      "publishedAt": "2026-12-01T16:05:44.000Z",
-      "descriptionArabic": "صحيفة إيرانية تهاجم علي الزيدي وتشبهه بصدام حسين مجلة المجلة",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMi9ARBVV95cUxQcDVHUTM3WWZFVjdaZXBGUEhkc19EOVhLaHVCemRaX3JEaHVDYV9oSHRJVDIzbk01RWgwTWFNdzN1ODhGZXc1dUtNMU9uSFVIM3RoMlVoWUJyNGlUZGpGX2xZTzNWQVlkRzVlMUNCcVZRWTNBX0ZtaDdpZG1YbkVEaDBOdUhCMzFZZVU4aF91dFI5c0o5eXhJVFdLTE5wRUI5ajhJcmtZcmlaN1F3cVczOW9Zc29lRUtzSHlKbkVVb2xjdGZEdzlubkE2Tk54Q0xlSkRHSUZwNFQ5TmdGOXhkQ05hcUFIWjJxenBxOU5QTDRzcDYtN3NEWmg2bFRXenZVTGsxMnljb243X0UzOFF1S3pSUXdDS0RxNEFGWU0tMXgxU19XbHZjZkl4NFNMa2RSM3FjWGRZd3lLcktVN3FrSDFvYlBGVkxBR2MxejV6Q2FKLVBMQ2cwMFV3MVJfV0hqU1pIQ2VtWU1kUDRoQ1YwcEFqMElCR0pybE4wZ2pYRWhyOWRiTjVDUWFhV3prcUJqdjNYUEk3SXRtNEJRTGZQU1lhOVlReDh4VHJpQlJMdVhXOXZ4bkpFeFkwa19oSWo4V1pVUUtseWdMWDNuSWFnX2hFOEhjZlBXbG9FT1ctTmd5YjBqcEpWcFVmRDRiTFY3T3FvYjhfdUxjRzBUa0V5TVFjMkZ2QWQ0YzhQZXR4QnBYNnhLZFFrTnR4NTBuMTltV2d1N216OGgta3I1a0R6aFpWczV2a2JYR3o5UWlOMnhmRDBmUWlFM216RVR2UDRLVlZCZUZPN1k4eGlIb1NGbGZIaFdVLW9ub1Z3cDFTNk9Tell3?oc=5",
-      "articleUrl": "https://www.majalla.com/node/334528/%D9%88%D8%AB%D8%A7%D8%A6%D9%82-%D9%88%D9%85%D8%B0%D9%83%D8%B1%D8%A7%D8%AA/%D8%B9%D9%84%D9%89-%D8%AE%D8%B7%D9%89-%D8%B5%D8%AF%D8%A7%D9%85-%D9%86%D8%B5%D9%91-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%B0%D9%8A-%D9%87%D8%A7%D8%AC%D9%85-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%88%D8%AD%D9%8F%D8%B0%D9%81-%D8%A8%D8%B9%D8%AF-%D9%86%D8%B4%D8%B1%D9%87",
-      "discoveryMethod": "google-news-rss",
-      "language": "ar",
-      "discoveryStatus": "DISCOVERED",
-      "urlStatus": "RESOLVED",
-      "contentStatus": "FULL_TEXT",
-      "officialSource": false,
-      "sourceReliability": "PUBLISHER",
-      "errorCode": null,
-      "discoveredAt": "2026-12-01T21:41:20.900Z",
-      "urlRecoveryMethod": null,
-      "titleSimilarity": null,
-      "urlResolutionMethod": "GOOGLE_NEWS_BATCHEXECUTE",
-      "resolvedAt": "2026-12-01T21:41:41.291Z",
-      "canonicalUrl": "https://www.majalla.com/node/334528/%D9%88%D8%AB%D8%A7%D8%A6%D9%82-%D9%88%D9%85%D8%B0%D9%83%D8%B1%D8%A7%D8%AA/%D8%B9%D9%84%D9%89-%D8%AE%D8%B7%D9%89-%D8%B5%D8%AF%D8%A7%D9%85-%D9%86%D8%B5%D9%91-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%B0%D9%8A-%D9%87%D8%A7%D8%AC%D9%85-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%88%D8%AD%D9%8F%D8%B0%D9%81-%D8%A8%D8%B9%D8%AF-%D9%86%D8%B4%D8%B1%D9%87",
-      "pagePublishedAt": "",
-      "originalTextArabic": "التصعيد بين بغداد وأربيل... هل يستغل الزيدي \"انكشاف\" الإقليم؟\n\nحجاج أدول لـ\"المجلة\": بلغت الأربعين وكان كل شيء معتما فقررت أن أصبح كاتبا\n\nروسيا وأوكرانيا في قبضة حرب الاستنزاف\n\nإسبانيا... دولة أوروبية جديدة تُرجّح كفة اليمين\n\nالسعودية تقلّص الإنفاق المتوقع وتعيد رسم أولويات الموازنة",
-      "sourceHost": "majalla.com",
-      "contentChars": 283,
-      "arabicRatio": 1.022,
-      "relevanceNote": "카테고리 전용 검증 미적용",
-      "fetchedAt": "2026-12-01T21:43:53.909Z",
-      "translation": {
-        "status": "COMPLETED",
-        "translationStatus": "COMPLETED",
-        "pipelineVersion": "FULL_TRANSLATION_V1",
-        "method": "ARABIC_TITLE_AND_FULL_TEXT_TO_KOREAN",
-        "sourceContentHash": "8f8cabcabe361cf87e29f4bc806e35e132a492926a91e464e4e70fd4fee7296d",
-        "sourceChars": 283,
-        "translatedChars": 193,
-        "fullTranslationGenerated": true,
-        "glossaryVersion": "2026-08-04.1",
-        "glossaryHash": "9af558a5c71f91db253a",
-        "preferredTermsSignature": "b059a4a7e0bbb91e17d6",
-        "preferredTermsApplied": [
-          "바그다드",
-          "아르빌"
-        ],
-        "model": "gpt-5.6-luna",
-        "chunkCount": 1,
-        "generatedAt": "2026-12-01T20:14:53.095Z",
-        "titleKo": "\"사담을 따라\"… 자이디를 공격한 뒤 게재 후 삭제된 이란 기사 전문",
-        "fullTextKo": "바그다드와 아르빌 간 긴장 고조… 자이디는 이 지역의 \"취약성 노출\"을 이용하는가?\n\n하자지 아둘, \"알마잘라\"에 밝혀: 마흔 살이 됐을 때 모든 것이 어두웠고, 작가가 되기로 결심했다\n\n소모전의 수렁에 빠진 러시아와 우크라이나\n\n스페인… 우파에 유리하게 기울어진 새로운 유럽 국가\n\n사우디아라비아, 예상 지출을 줄이고 예산 우선순위를 다시 설정"
-      },
-      "analysis": {
-        "status": "PENDING",
-        "category": "politics",
-        "recommendation": "USER_REVIEW_REQUIRED",
-        "relevanceScore": null,
-        "recommendationReason": ""
-      },
-      "selection": {
-        "selected": false,
-        "reportSection": null,
-        "displayOrder": null,
-        "userNote": ""
-      },
-      "importance": {
-        "score": 12,
-        "stars": 0.5,
-        "ratingScale": "0.5_TO_5_STARS",
-        "level": "LOW",
-        "levelKo": "낮음",
-        "reportStatus": "EXCLUDE",
-        "scoringMethod": "CATEGORY_RULES_STAR_V8",
-        "scoredAt": "2026-12-01T21:45:08.233Z",
-        "breakdown": {
-          "nationalImportance": 5,
-          "businessImpact": 0,
-          "politicalImpact": 0,
-          "reportValue": 3,
-          "sourceReliability": 4
-        },
-        "reportPriority": "REFERENCE",
-        "categoryRelevance": "LOW",
-        "businessRelevance": "LOW",
-        "reasonKo": "해당 카테고리의 핵심성·규모·기관 권한·보고서 활용가치를 종합 평가함",
-        "scoringVersion": 9,
-        "scoreFingerprint": "36b48d07b163873af4a7",
-        "ruleScore": 12,
-        "category": "politics",
-        "categoryFloor": 0,
-        "categoryFloorRule": "NONE",
-        "categoryFloorReasonKo": "",
-        "businessFloor": 0,
-        "businessFloorRule": "NONE",
-        "businessFloorReasonKo": "",
-        "floorScore": 0,
-        "floorRule": "NONE",
-        "floorReasonKo": "",
-        "aiScore": null,
-        "aiWeight": 0,
-        "ruleWeight": 1,
-        "aiModel": null,
-        "aiReportPriority": null,
-        "aiReasonKo": "",
-        "aiBreakdown": null
-      },
-      "eventGroup": {
-        "groupId": "event-HaFg_EzLnKlPXntd0o",
-        "representativeArticleId": "discovery-zQI_C59AMuH7l6H5q6-O0JD4",
-        "isRepresentative": true,
-        "memberCount": 1,
-        "duplicateCount": 0
-      },
-      "contentHash": "8f8cabcabe361cf87e29f4bc806e35e132a492926a91e464e4e70fd4fee7296d",
-      "contentCheckedAt": "2026-12-01T21:43:53.909Z",
-      "contentChanged": false,
-      "processingReused": true,
-      "categoryRouting": {
-        "from": "international",
-        "to": "politics",
-        "reason": "이라크가 직접 주체인 외교·정부·전략적 협력",
-        "locked": true,
-        "method": "STRICT_CATEGORY_GATE_V5"
-      }
-    },
-    {
-      "schemaVersion": "1.0",
       "articleId": "discovery-lYi_5yfOz8yoMf6S-EbVGbZO",
       "keywordId": "politics-pm-003",
       "category": "politics",
@@ -2524,9 +2237,9 @@
       "contentCheckedAt": "2026-12-01T21:43:56.651Z",
       "contentChanged": false,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       },
@@ -2577,149 +2290,6 @@
         "aiReportPriority": null,
         "aiReasonKo": "",
         "aiBreakdown": null
-      }
-    },
-    {
-      "schemaVersion": "1.0",
-      "articleId": "discovery-jxe9Lo-6jRMirUVSPtjJHkUs",
-      "keywordId": "international-us-001",
-      "category": "politics",
-      "priority": 96,
-      "queryArabic": "(الولايات المتحدة OR واشنطن) العراق انسحاب القوات",
-      "requiredTerms": [
-        "العراق"
-      ],
-      "optionalTerms": [
-        "انسحاب القوات",
-        "القوات الأميركية",
-        "التحالف الدولي",
-        "قاعدة عسكرية"
-      ],
-      "excludedTerms": [
-        "رياضة",
-        "فن"
-      ],
-      "originalTitleArabic": "حدود القوة العسكرية الأمريكية في منطقة الشرق الأوسط وشمال أفريقيا",
-      "sourceArabic": "أخبار حياة",
-      "sourceHomepage": "https://akhbarhayat.com",
-      "publishedAt": "2026-12-01T01:47:01.000Z",
-      "descriptionArabic": "حدود القوة العسكرية الأمريكية في منطقة الشرق الأوسط وشمال أفريقيا أخبار حياة",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNbHRnTzdGZ05xR1ZEZmxvZ0MtZUxWQTNkN1pjVFpIcHpRbllZVVpGaU1hTlZCZGxkZXJqWEkyV0toNHk4T3k1aUJWU0ZUbXZYLXEybjNlb2hNeEJhTTRGVGNNZk00bkpjVHZhWDktWDhmSGVTb0pyQk5QcW52d2FyUlBTX1J5M2ZpTE83c0xTdHNMWHBEOFJLTWlRbGxKdHFEZzRRTjZqN0lWZmt0WFpvaE5zUzAwRmtyclNGc1hGSl92Z3ptYjBmdjlsY0xWazhHV3JmajctazE2dXRjN01jUHJHV0FTWjkybWpUNHFCVFpOcXpYQTRRTVZ2cnJnVzVnQUZSYkgyaTRsTEc0LVVUNlkzSkpkWDVtSzJEallOOGRYWmx1MzJCZ09TclUzT2dKdzUzRXpscXFKSy1JdXZPVmhGaWc3Q3NYYXU5czdn?oc=5",
-      "articleUrl": "https://akhbarhayat.com/1266794/%D8%AD%D8%AF%D9%88%D8%AF-%D8%A7%D9%84%D9%82%D9%88%D8%A9-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D9%86%D8%B7%D9%82",
-      "discoveryMethod": "google-news-rss",
-      "language": "ar",
-      "discoveryStatus": "DISCOVERED",
-      "urlStatus": "RESOLVED",
-      "contentStatus": "FULL_TEXT",
-      "officialSource": false,
-      "sourceReliability": "PUBLISHER",
-      "errorCode": null,
-      "discoveredAt": "2026-12-01T21:41:20.900Z",
-      "urlRecoveryMethod": null,
-      "titleSimilarity": null,
-      "urlResolutionMethod": "GOOGLE_NEWS_BATCHEXECUTE",
-      "resolvedAt": "2026-12-01T21:41:47.536Z",
-      "canonicalUrl": "https://akhbarhayat.com/1266794/%d8%ad%d8%af%d9%88%d8%af-%d8%a7%d9%84%d9%82%d9%88%d8%a9-%d8%a7%d9%84%d8%b9%d8%b3%d9%83%d8%b1%d9%8a%d8%a9-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d8%a9-%d9%81%d9%8a-%d9%85%d9%86%d8%b7%d9%82",
-      "pagePublishedAt": "2026-12-01T01:47:01.000Z",
-      "originalTextArabic": "أخبار حياة – عمرو حمزاوي* على الرغم من النجاح السريع في الإطاحة بالرئيس العراقي صدام حسين عام 2003، منيت الولايات المتحدة بخسارة استراتيجية مهينة حين تعثرت جهود ما بعد الحرب واندلع تمرد مسلح طويل الأمد. فقد افترضت إدارة الرئيس الأمريكي جورج دبليو بوش، خطأً، أن إسقاط نظام سلطوي سيمهد تلقائياً الطريق أمام إعادة بناء دولة حديثة على غرار النماذج الليبرالية الغربية. غير أن ما حدث كان نقيض ذلك تماماً، إذ أفضى الإخفاق في الهندسة السياسية إلى ظهور جماعات وشبكات عنيفة. وأدى تفكيك مؤسسات الدولة العراقية إلى فراغ مؤسسي هائل، سارعت قوى إقليمية إلى التدخل فيه، وفي مقدمتها إيران التي وظفت شبكة الفاعلين من غير الدول وتحالفات الميليشيات التابعة لها لتستثمر انهيار العراق لمصلحتها، ولتعيد تعريف دورها الإقليمي. وقد شكّل ذلك نقطة تحول في ميزان القوى الإقليمي لصالح إيران، وقيّد في الوقت ذاته القوة الأمريكية. وأجبرت الإخفاقات البنيوية في العراق واشنطن على إعادة تقييم جدوى التدخل العسكري المباشر كأداة للتغيير السياسي. ففي العقد التالي، شهد الانخراط العسكري المباشر تراجعاً ملحوظاً، رافقه اعتماد متزايد على الشركاء المحليين، سواء عبر صفقات السلاح أو التعاون الاستخباراتي أو إقامة شبكات من القواعد العسكرية الدائمة التي تنطوي على كلفة سياسية وبشرية أقل. ففي ذروة الحضور العسكري الأمريكي في المنطقة، كان أكثر من 170 ألف جندي أمريكي يقاتلون في العراق وأفغانستان. وبحلول عام 2012، أي بعد عام واحد من الانسحاب العسكري الأمريكي الأول من العراق، انخفض عدد القوات في عموم المنطقة إلى نحو 40,500 جندي، ثم إلى 7,500 فقط بحلول عام 2025.\n\nعادت واشنطن مؤخراً إلى التخلي عن محاولات صون المشروعية من خلال التعاون الإقليمي، وتبنّت استراتيجية قوامها الهيمنة العسكرية\n\nوجاءت التجربة الأمريكية مع تنظيم «الدولة الإسلامية» (داعش) المعلن ذاتياً، والتي بدأت في سبتمبر/ايلول 2014، أفضل نسبياً من التجربة العراقية، ويعود ذلك في المقام الأول إلى أن الفاعلين الإقليميين رأوا فيها قدراً أكبر من المشروعية. فقد ضم التحالف الدولي لهزيمة تنظيم «داعش» أربعة وسبعين شريكاً، ونجح في مهمته، إذ أعلنت الولايات المتحدة في عام 2019 الهزيمة الإقليمية الكاملة للتنظيم. ورغم أن الهدف السياسي الأوسع، أي القضاء الفعلي على «داعش»، لم يتحقق بعد، فإن التحالف الدولي حظي بقدر أكبر من المشروعية على المستوى الإقليمي، ما مكّن القوى المحلية من قيادة العمليات على الأرض، وعزز بالتالي من فرص نجاحه. بيد أن واشنطن عادت مؤخراً إلى التخلي عن محاولات صون المشروعية من خلال التعاون الإقليمي، وتبنّت استراتيجية قوامها الهيمنة العسكرية. فسعياً إلى استثمار ما بدا أنه أفول طبيعي للمرشد الأعلى الإيراني آية الله علي خامنئي، أطلقت إدارة الرئيس الأمريكي دونالد ترامب في 28 فبراير/شباط 2026 عملية «الغضب الملحمي» (Epic Fury)، وهي حملة عسكرية مشتركة نُفذت بالتعاون مع إسرائيل. وحتى الآن، لم تخفق الولايات المتحدة في تحقيق أي من أهدافها المعلنة فحسب، بل ألحقت كذلك ضرراً بالغاً بمشروعيتها بوصفها قوة مُحقِّقة للاستقرار في منطقة الشرق الأوسط وشمال أفريقيا، وشريكاً أمنياً لحلفائها في المنطقة، ومفاوضاً موثوقاً، وداعماً للتنمية الاقتصادية الإقليمية. لقد وضعت الحرب على إيران شركاء واشنطن في الخليج، الذين تقوم علاقاتهم بالولايات المتحدة على الضمانات الأمنية الأمريكية، في دائرة الاستهداف المباشر. ومع أن قدرات الدفاع الجوي الأمريكية أدت دوراً محورياً في حماية الحلفاء من الهجمات الإيرانية، فإن هؤلاء الشركاء لن ينسوا قريباً السياسة المتهورة التي استدعت تلك الهجمات في المقام الأول. يضاف إلى ذلك أن التداعيات الاقتصادية للحرب أحدثت بالفعل اضطراباً واسعاً في المنطقة، وسوف تستمر كذلك في المستقبل المنظور، الأمر الذي يفاقم من تآكل مشروعية المقاربة الأمريكية. فإغلاق مضيق هرمز أمام حركة السلع لا يعطل تدفقات النفط والغاز الطبيعي المسال فحسب، بل يعطل أيضاً شحن الأسمدة الحيوية للزراعة، ويؤثر في معدلات السياحة وحركة الطيران وأسواق العقارات والبنية التحتية للذكاء الاصطناعي. وحتى يوليو/تموز 2026، ما زالت الجهود الرامية إلى تسوية الصراع دبلوماسياً متعثرة. ومع ذلك، اعتمدت الولايات المتحدة، منذ غزو العراق عام 2003، على نحو متزايد على تدابير عسكرية غير قسرية. فهي أكبر مصدّر للسلاح إلى المنطقة، وتحتفظ بثماني قواعد دائمة، وتقود التدريبات العسكرية المشتركة وبرامج التدريب العسكري الأجنبية، وتقدم لحلفائها ضمانات أمنية. وحين سحبت واشنطن أفرادها العسكريين من المنطقة في أعقاب حرب العراق، ضاعفت حجم عمليات نقل السلاح السنوية وعدد التدريبات العسكرية المشتركة مع الشركاء الإقليميين. وقد أتاحت هذه الأشكال الأقل مباشرة من الانخراط للولايات المتحدة بناء علاقة أمنية غير مباشرة مع هذه الدول. ومن خلال إحكام قبضتها على من يحصل على أي أسلحة وتقنيات دفاعية ومعارف استراتيجية ومعلومات استخباراتية أمنية، تمنح هذه العلاقات العسكرية غير القسرية الولايات المتحدة قدراً أكبر من النفوذ في المنطقة.\n\n٭ كاتب مصري",
-      "sourceHost": "akhbarhayat.com",
-      "contentChars": 4309,
-      "arabicRatio": 1.0096,
-      "relevanceNote": "카테고리 전용 검증 미적용",
-      "fetchedAt": "2026-12-01T21:43:56.070Z",
-      "translation": {
-        "status": "COMPLETED",
-        "translationStatus": "COMPLETED",
-        "pipelineVersion": "FULL_TRANSLATION_V1",
-        "method": "ARABIC_TITLE_AND_FULL_TEXT_TO_KOREAN",
-        "sourceContentHash": "0fc04497c12ec19ffb8504eb1615077b8ceb29901219da048d5cc4f36dba43f2",
-        "sourceChars": 4309,
-        "translatedChars": 2344,
-        "fullTranslationGenerated": true,
-        "glossaryVersion": "2026-08-04.1",
-        "glossaryHash": "9af558a5c71f91db253a",
-        "preferredTermsSignature": "6448bb97c072903bf0b9",
-        "preferredTermsApplied": [
-          "국제연합군",
-          "호르무즈 해협"
-        ],
-        "model": "gpt-5.6-luna",
-        "chunkCount": 1,
-        "generatedAt": "2026-12-01T20:14:41.201Z",
-        "titleKo": "중동 및 북아프리카 지역에서 미국 군사력의 한계",
-        "fullTextKo": "아크바르 하야트 - 암르 함자위\n\n미국은 2003년 이라크 대통령 사담 후세인을 신속하게 축출하는 데 성공했지만, 전후 노력이 난항을 겪고 장기적인 무장 반란이 발발하면서 굴욕적인 전략적 패배를 겪었다. 미국 대통령 조지 W. 부시 행정부는 권위주의 체제를 무너뜨리면 서구 자유주의 모델을 본뜬 현대 국가를 재건하는 길이 자동으로 열릴 것이라고 잘못 가정했다. 그러나 실제로 일어난 일은 정반대였다. 정치 공학의 실패는 폭력적인 집단과 네트워크의 출현으로 이어졌다. 이라크 국가기관의 해체는 거대한 제도적 공백을 만들었고, 역내 세력들이 신속하게 그 공백에 개입했다. 그중에서도 이란은 비국가 행위자 네트워크와 자신에게 종속된 민병대 동맹을 활용해 이라크의 붕괴를 자국의 이익을 위해 이용하고, 자신의 역내 역할을 재정의했다. 이는 이란에 유리한 역내 세력 균형의 전환점이 되었으며, 동시에 미국의 힘을 제약했다. 이라크에서의 구조적 실패는 워싱턴으로 하여금 정치적 변화를 위한 수단으로서 직접적인 군사 개입의 실효성을 재평가하도록 만들었다. 그 뒤 10년 동안 직접적인 군사 개입은 눈에 띄게 감소했고, 무기 거래와 정보 협력, 정치적 및 인적 비용이 더 낮은 영구 군사기지 네트워크 구축 등을 통해 현지 파트너에 대한 의존은 증가했다. 미국의 역내 군사 주둔이 정점에 달했을 때에는 17만 명이 넘는 미군 병력이 이라크와 아프가니스탄에서 전투를 벌이고 있었다. 2012년에는, 미국이 이라크에서 처음으로 군사 철수를 단행한 지 1년 뒤, 역내 전체 병력 수가 약 4만 500명으로 감소했고, 2025년에는 다시 7,500명으로 줄었다.\n\n최근 워싱턴은 역내 협력을 통한 정당성 유지 시도를 포기하고, 군사적 패권을 근간으로 하는 전략을 채택했다.\n\n자칭 이슬람국가 조직, 즉 다에시와 미국이 벌인 경험은 2014년 9월에 시작되었는데, 이라크에서의 경험보다 상대적으로 나았다. 이는 무엇보다 역내 행위자들이 이 작전에 더 큰 정당성이 있다고 보았기 때문이다. 다에시 격퇴를 위한 국제연합군에는 74개 파트너가 참여했고, 임무에 성공했다. 미국은 2019년 이 조직의 역내 완전한 패배를 선언했다. 더 광범위한 정치적 목표, 즉 다에시를 실질적으로 제거하는 일은 아직 달성되지 않았지만, 국제연합군은 역내에서 더 큰 정당성을 확보했고, 이에 따라 현지 세력이 지상 작전을 주도할 수 있었으며, 결과적으로 작전 성공 가능성도 높아졌다. 그러나 최근 워싱턴은 역내 협력을 통해 정당성을 유지하려는 시도를 다시 포기하고, 군사적 패권을 근간으로 하는 전략을 채택했다. 이란 최고지도자 아야톨라 알리 하메네이가 자연스럽게 쇠퇴하는 것으로 보였던 상황을 이용하기 위해, 도널드 트럼프 미국 대통령 행정부는 2026년 2월 28일 이스라엘과 협력해 공동으로 수행한 군사 작전인 에픽 퓨리를 개시했다. 현재까지 미국은 선언한 목표를 하나도 달성하지 못했을 뿐만 아니라, 중동 및 북아프리카 지역의 안정을 실현하는 세력으로서, 역내 동맹국들의 안보 파트너로서, 신뢰할 수 있는 협상자로서, 역내 경제 발전의 지원자로서 자신의 정당성에도 막대한 피해를 입혔다. 이란과의 전쟁은 미국과의 관계가 미국의 안보 보장에 기반을 두고 있는 걸프 지역의 워싱턴 파트너들을 직접적인 공격 대상이 되는 상황에 놓았다. 미국의 방공 능력이 동맹국들을 이란의 공격으로부터 보호하는 데 중추적인 역할을 했지만, 이들 파트너는 그러한 공격을 애초에 불러온 무모한 정책을 쉽사리 잊지 않을 것이다. 여기에 전쟁의 경제적 여파가 이미 역내에 광범위한 혼란을 일으켰고 가까운 미래에도 계속될 것이므로, 미국식 접근법의 정당성 훼손은 더욱 심해지고 있다. 호르무즈 해협을 통한 상품 운송을 차단하면 석유와 액화천연가스의 흐름만 방해되는 것이 아니라, 농업에 필수적인 비료의 수송도 차질을 빚고 관광률과 항공 운항, 부동산 시장, 인공지능 인프라에도 영향을 미친다. 2026년 7월까지도 분쟁을 외교적으로 해결하려는 노력은 여전히 교착 상태에 빠져 있다. 그럼에도 미국은 2003년 이라크 침공 이후 점점 더 비강압적인 군사 조치에 의존해 왔다. 미국은 이 지역에 대한 최대 무기 수출국이며, 8개의 영구 기지를 유지하고, 공동 군사훈련과 해외 군사훈련 프로그램을 주도하며, 동맹국들에게 안보 보장을 제공한다. 이라크 전쟁 이후 워싱턴이 역내에서 자국 군사 인력을 철수했을 때, 연간 무기 이전 규모와 역내 파트너들과의 공동 군사훈련 횟수를 두 배로 늘렸다. 이러한 보다 간접적인 형태의 개입을 통해 미국은 이 국가들과 간접적인 안보 관계를 구축할 수 있었다. 누가 어떤 무기와 방위 기술, 전략 지식, 안보 정보를 획득하는지를 장악함으로써, 이러한 비강압적 군사 관계는 미국에 역내에서 더 큰 영향력을 부여한다.\n\n저자: 이집트인"
-      },
-      "analysis": {
-        "status": "PENDING",
-        "category": "politics",
-        "recommendation": "USER_REVIEW_REQUIRED",
-        "relevanceScore": null,
-        "recommendationReason": ""
-      },
-      "selection": {
-        "selected": false,
-        "reportSection": null,
-        "displayOrder": null,
-        "userNote": ""
-      },
-      "importance": {
-        "score": 23,
-        "stars": 1,
-        "ratingScale": "0.5_TO_5_STARS",
-        "level": "LOW",
-        "levelKo": "낮음",
-        "reportStatus": "EXCLUDE",
-        "scoringMethod": "CATEGORY_RULES_STAR_V8",
-        "scoredAt": "2026-12-01T21:45:08.233Z",
-        "breakdown": {
-          "nationalImportance": 5,
-          "businessImpact": 0,
-          "politicalImpact": 5,
-          "reportValue": 7,
-          "sourceReliability": 6
-        },
-        "reportPriority": "REFERENCE",
-        "categoryRelevance": "LOW",
-        "businessRelevance": "LOW",
-        "reasonKo": "해당 카테고리의 핵심성·규모·기관 권한·보고서 활용가치를 종합 평가함",
-        "scoringVersion": 9,
-        "scoreFingerprint": "86bfaac8e4b0ae80eb26",
-        "ruleScore": 23,
-        "category": "politics",
-        "categoryFloor": 0,
-        "categoryFloorRule": "NONE",
-        "categoryFloorReasonKo": "",
-        "businessFloor": 0,
-        "businessFloorRule": "NONE",
-        "businessFloorReasonKo": "",
-        "floorScore": 0,
-        "floorRule": "NONE",
-        "floorReasonKo": "",
-        "aiScore": null,
-        "aiWeight": 0,
-        "ruleWeight": 1,
-        "aiModel": null,
-        "aiReportPriority": null,
-        "aiReasonKo": "",
-        "aiBreakdown": null
-      },
-      "eventGroup": {
-        "groupId": "event-lQj8q6ljSViw-M0fVB",
-        "representativeArticleId": "discovery-jxe9Lo-6jRMirUVSPtjJHkUs",
-        "isRepresentative": true,
-        "memberCount": 1,
-        "duplicateCount": 0
-      },
-      "contentHash": "0fc04497c12ec19ffb8504eb1615077b8ceb29901219da048d5cc4f36dba43f2",
-      "contentCheckedAt": "2026-12-01T21:43:56.070Z",
-      "contentChanged": false,
-      "processingReused": true,
-      "categoryRouting": {
-        "from": "international",
-        "to": "politics",
-        "reason": "이라크가 직접 주체인 외교·정부·전략적 협력",
-        "locked": true,
-        "method": "STRICT_CATEGORY_GATE_V5"
       }
     },
     {
@@ -5899,9 +5469,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "politics",
         "to": "politics",
-        "reason": "이라크가 직접 주체인 외교·정부·전략적 협력",
+        "reason": "이라크 정치·정부·의회 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -7211,147 +6781,6 @@
         "aiBreakdown": null
       },
       "processingReused": true
-    },
-    {
-      "schemaVersion": "1.0",
-      "articleId": "discovery-bXMepFflsy6Fdns2sK2RxmRo",
-      "keywordId": "international-turkey-001",
-      "category": "politics",
-      "priority": 96,
-      "queryArabic": "تركيا العراق طريق التنمية المياه الأمن",
-      "requiredTerms": [
-        "العراق"
-      ],
-      "optionalTerms": [
-        "تركيا",
-        "طريق التنمية",
-        "المياه",
-        "الأمن",
-        "النفط عبر جيهان"
-      ],
-      "excludedTerms": [
-        "السياحة",
-        "كرة القدم"
-      ],
-      "originalTitleArabic": "رئيس أركان الجيش يؤكد أهمية تعزيز قدرات القوة البحرية وحماية المياه الإقليمية",
-      "sourceArabic": "وكالة اليوم الإخبارية",
-      "sourceHomepage": "https://today-agency.net",
-      "publishedAt": "2026-11-29T19:17:35.000Z",
-      "descriptionArabic": "رئيس أركان الجيش يؤكد أهمية تعزيز قدرات القوة البحرية وحماية المياه الإقليمية وكالة اليوم الإخبارية",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94NU5sVFU2QXNyOUsxajFPUHFfc2dhdU5qdlBuaU8tMTUxVHRuSGtYSWpyS21nak4wdnRqWXdRM1pWVkRPdklBQ1F0WWQ4bVU?oc=5",
-      "articleUrl": "https://today-agency.net/Details/67079",
-      "discoveryMethod": "google-news-rss",
-      "language": "ar",
-      "discoveryStatus": "DISCOVERED",
-      "urlStatus": "RESOLVED",
-      "contentStatus": "FULL_TEXT",
-      "officialSource": false,
-      "sourceReliability": "PUBLISHER",
-      "errorCode": null,
-      "discoveredAt": "2026-12-01T21:41:20.689Z",
-      "urlRecoveryMethod": null,
-      "titleSimilarity": 0.1439,
-      "urlResolutionMethod": "GOOGLE_NEWS_BATCHEXECUTE",
-      "resolvedAt": "2026-12-01T21:42:19.833Z",
-      "canonicalUrl": "https://today-agency.net/Details/67079",
-      "pagePublishedAt": "",
-      "originalTextArabic": "وكالة اخبارية عراقية مستقلة تنشر اخبار العراق السياسية والامنية والمحلية والاخبار الدولية\n\nلا تنتمي",
-      "sourceHost": "today-agency.net",
-      "contentChars": 99,
-      "arabicRatio": 1,
-      "relevanceNote": "카테고리 전용 검증 미적용",
-      "fetchedAt": "2026-12-01T21:44:10.028Z",
-      "translation": {
-        "status": "COMPLETED",
-        "translationStatus": "COMPLETED",
-        "pipelineVersion": "FULL_TRANSLATION_V1",
-        "method": "ARABIC_TITLE_AND_FULL_TEXT_TO_KOREAN",
-        "sourceContentHash": "285ba57785a8698df6fd0500ce9c55bdf699181695e360a7577c17d3aab271e7",
-        "sourceChars": 99,
-        "translatedChars": 53,
-        "fullTranslationGenerated": true,
-        "glossaryVersion": "2026-08-04.1",
-        "glossaryHash": "9af558a5c71f91db253a",
-        "preferredTermsSignature": "",
-        "preferredTermsApplied": [],
-        "model": "gpt-5.6-luna",
-        "chunkCount": 1,
-        "generatedAt": "2026-11-30T02:23:25.477Z",
-        "titleKo": "육군 참모총장, 해군 전력 강화와 영해 보호의 중요성 강조",
-        "fullTextKo": "이라크의 정치·안보·국내 소식과 국제 뉴스를 보도하는 독립 이라크 뉴스 통신사\n\n소속되지 않는다"
-      },
-      "analysis": {
-        "status": "PENDING",
-        "category": "politics",
-        "recommendation": "USER_REVIEW_REQUIRED",
-        "relevanceScore": null,
-        "recommendationReason": ""
-      },
-      "selection": {
-        "selected": false,
-        "reportSection": null,
-        "displayOrder": null,
-        "userNote": ""
-      },
-      "importance": {
-        "score": 4,
-        "stars": 0.5,
-        "ratingScale": "0.5_TO_5_STARS",
-        "level": "LOW",
-        "levelKo": "낮음",
-        "reportStatus": "EXCLUDE",
-        "scoringMethod": "CATEGORY_RULES_STAR_V8",
-        "scoredAt": "2026-12-01T21:45:08.233Z",
-        "breakdown": {
-          "nationalImportance": 5,
-          "businessImpact": 0,
-          "politicalImpact": 0,
-          "reportValue": 3,
-          "sourceReliability": 4
-        },
-        "reportPriority": "REFERENCE",
-        "categoryRelevance": "LOW",
-        "businessRelevance": "LOW",
-        "reasonKo": "해당 카테고리의 핵심성·규모·기관 권한·보고서 활용가치를 종합 평가함",
-        "scoringVersion": 9,
-        "scoreFingerprint": "c26944be7ab7053cf3e4",
-        "ruleScore": 4,
-        "category": "politics",
-        "categoryFloor": 0,
-        "categoryFloorRule": "NONE",
-        "categoryFloorReasonKo": "",
-        "businessFloor": 0,
-        "businessFloorRule": "NONE",
-        "businessFloorReasonKo": "",
-        "floorScore": 0,
-        "floorRule": "NONE",
-        "floorReasonKo": "",
-        "aiScore": null,
-        "aiWeight": 0,
-        "ruleWeight": 1,
-        "aiModel": null,
-        "aiReportPriority": null,
-        "aiReasonKo": "",
-        "aiBreakdown": null
-      },
-      "eventGroup": {
-        "groupId": "event-qBFpANCfSwh6RP9X4t",
-        "representativeArticleId": "discovery-bXMepFflsy6Fdns2sK2RxmRo",
-        "isRepresentative": true,
-        "memberCount": 1,
-        "duplicateCount": 0
-      },
-      "contentHash": "285ba57785a8698df6fd0500ce9c55bdf699181695e360a7577c17d3aab271e7",
-      "contentCheckedAt": "2026-12-01T21:44:10.028Z",
-      "contentChanged": false,
-      "processingReused": true,
-      "categoryRouting": {
-        "from": "international",
-        "to": "politics",
-        "reason": "이라크가 직접 주체인 외교·정부·전략적 협력",
-        "locked": true,
-        "method": "STRICT_CATEGORY_GATE_V5"
-      }
     },
     {
       "schemaVersion": "1.0",
@@ -17576,9 +17005,9 @@
       "contentChanged": true,
       "processingReused": false,
       "categoryRouting": {
-        "from": "international",
+        "from": "politics",
         "to": "politics",
-        "reason": "이라크가 직접 주체인 외교·정부·전략적 협력",
+        "reason": "이라크 정치·정부·의회 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       },
@@ -18722,9 +18151,9 @@
       "contentChanged": true,
       "processingReused": false,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       },
@@ -23572,16 +23001,11 @@
       "contentCheckedAt": "2026-12-01T21:44:24.191Z",
       "contentChanged": false,
       "categoryRouting": {
-        "from": "politics",
+        "from": "economy",
         "to": "economy",
-        "reason": "iraq-government-housing-policy",
-        "scores": {
-          "economyHeadline": 1,
-          "governmentHousing": true
-        },
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
-        "method": "DIRECT_IRAQ_INTERNATIONAL_ROUTER_V1",
-        "routedAt": "2026-12-01T21:44:34.180Z"
+        "method": "STRICT_CATEGORY_GATE_V5"
       },
       "eventGroup": {
         "groupId": "event-uQtG9-6xR6gabdOkfD",
@@ -37325,9 +36749,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -37605,9 +37029,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -38563,9 +37987,9 @@
       "contentCheckedAt": "2026-12-01T21:44:27.726Z",
       "contentChanged": false,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       },
@@ -40540,9 +39964,9 @@
       "contentCheckedAt": "2026-12-01T21:44:28.715Z",
       "contentChanged": false,
       "categoryRouting": {
-        "from": "international",
+        "from": "politics",
         "to": "politics",
-        "reason": "이라크가 직접 주체인 외교·정부·전략적 협력",
+        "reason": "이라크 정치·정부·의회 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       },
@@ -41012,9 +40436,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -41247,9 +40671,9 @@
       "contentChanged": true,
       "processingReused": false,
       "categoryRouting": {
-        "from": "international",
+        "from": "politics",
         "to": "politics",
-        "reason": "이라크가 직접 주체인 외교·정부·전략적 협력",
+        "reason": "이라크 정치·정부·의회 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       },
@@ -46163,14 +45587,14 @@
   },
   "iraqScopeGate": {
     "method": "EXACT_ARABIC_TOKEN_SCOPE_V3",
-    "before": 358,
-    "retained": 356,
-    "excluded": 2,
+    "before": 323,
+    "retained": 322,
+    "excluded": 1,
     "leadChars": 2200,
     "primaryForeignLeadChars": 900
   },
   "eventGrouping": {
-    "groupCount": 296,
+    "groupCount": 292,
     "duplicateGroupCount": 22,
     "duplicateArticleCount": 27,
     "maxHours": 72,
