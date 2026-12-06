@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "month": "2026-11",
-  "updatedAt": "2026-12-06T01:54:24.551Z",
+  "updatedAt": "2026-12-06T10:56:47.352Z",
   "count": 543,
   "articles": [
     {
@@ -52,13 +52,13 @@
       "sourceArabic": "الشرق للأخبار",
       "sourceHost": "asharq.com",
       "category": "security",
-      "titleKo": "이라크, 디얄라 작전 중 이슬람국가 지도자 암살 발표",
+      "titleKo": "",
       "titleArabic": "العراق يعلن اغتيال قيادي بـ\\\"داعش\\\" خلال عملية في ديالى",
       "articleUrl": "https://asharq.com/politics/204006/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84-%D9%82%D9%8A%D8%A7%D8%AF%D9%8A-%D8%A8-%D8%AF%D8%A7%D8%B9%D8%B4-%D8%AE%D9%84%D8%A7%D9%84-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AF%D9%8A%D8%A7%D9%84%D9%89/",
-      "importanceScore": 42,
-      "importanceStars": 2,
+      "importanceScore": null,
+      "importanceStars": null,
       "selected": false,
-      "contentHash": "a7f357046f61bf825a536d91ec94afc290cf576974b378fa24b379995be8f8a3"
+      "contentHash": ""
     },
     {
       "articleId": "discovery-h_Za6NhST2iQvCHt0BHVKkNG",
