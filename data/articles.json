@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-10T18:53:01.403Z",
+  "generatedAt": "2026-12-10T21:10:47.714Z",
   "lookbackDays": 14,
-  "count": 352,
+  "count": 351,
   "categoryCounts": {
-    "politics": 204,
+    "politics": 203,
     "security": 52,
     "economy": 69,
     "international": 20,
@@ -2595,9 +2595,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -2877,9 +2877,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -4249,16 +4249,11 @@
       "contentCheckedAt": "2026-12-10T18:41:36.671Z",
       "contentChanged": false,
       "categoryRouting": {
-        "from": "politics",
+        "from": "economy",
         "to": "economy",
-        "reason": "iraq-government-housing-policy",
-        "scores": {
-          "economyHeadline": 1,
-          "governmentHousing": true
-        },
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
-        "method": "DIRECT_IRAQ_INTERNATIONAL_ROUTER_V1",
-        "routedAt": "2026-12-10T18:42:13.483Z"
+        "method": "STRICT_CATEGORY_GATE_V5"
       },
       "eventGroup": {
         "groupId": "event-UWfrzmurlbItT8gNeR",
@@ -4839,9 +4834,9 @@
       "contentChanged": true,
       "processingReused": false,
       "categoryRouting": {
-        "from": "international",
+        "from": "security",
         "to": "security",
-        "reason": "이라크 직접 연관 양자 안보·군사·국경·테러 대응",
+        "reason": "이라크 내 테러·치안·바그다드 시위 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       },
@@ -7887,9 +7882,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -18152,9 +18147,9 @@
       "contentChanged": true,
       "processingReused": false,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       },
@@ -21497,9 +21492,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -39110,147 +39105,6 @@
     },
     {
       "schemaVersion": "1.0",
-      "articleId": "discovery-bXMepFflsy6Fdns2sK2RxmRo",
-      "keywordId": "international-turkey-001",
-      "category": "politics",
-      "priority": 96,
-      "queryArabic": "تركيا العراق طريق التنمية المياه الأمن",
-      "requiredTerms": [
-        "العراق"
-      ],
-      "optionalTerms": [
-        "تركيا",
-        "طريق التنمية",
-        "المياه",
-        "الأمن",
-        "النفط عبر جيهان"
-      ],
-      "excludedTerms": [
-        "السياحة",
-        "كرة القدم"
-      ],
-      "originalTitleArabic": "رئيس أركان الجيش يؤكد أهمية تعزيز قدرات القوة البحرية وحماية المياه الإقليمية",
-      "sourceArabic": "وكالة اليوم الإخبارية",
-      "sourceHomepage": "https://today-agency.net",
-      "publishedAt": "2026-11-29T19:17:35.000Z",
-      "descriptionArabic": "رئيس أركان الجيش يؤكد أهمية تعزيز قدرات القوة البحرية وحماية المياه الإقليمية وكالة اليوم الإخبارية",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94NU5sVFU2QXNyOUsxajFPUHFfc2dhdU5qdlBuaU8tMTUxVHRuSGtYSWpyS21nak4wdnRqWXdRM1pWVkRPdklBQ1F0WWQ4bVU?oc=5",
-      "articleUrl": "https://today-agency.net/Details/67079",
-      "discoveryMethod": "google-news-rss",
-      "language": "ar",
-      "discoveryStatus": "DISCOVERED",
-      "urlStatus": "RESOLVED",
-      "contentStatus": "FULL_TEXT",
-      "officialSource": false,
-      "sourceReliability": "PUBLISHER",
-      "errorCode": null,
-      "discoveredAt": "2026-12-10T18:39:17.979Z",
-      "urlRecoveryMethod": null,
-      "titleSimilarity": 0.1428,
-      "urlResolutionMethod": "GOOGLE_NEWS_BATCHEXECUTE",
-      "resolvedAt": "2026-12-10T18:41:07.550Z",
-      "canonicalUrl": "https://today-agency.net/Details/67079",
-      "pagePublishedAt": "",
-      "originalTextArabic": "وكالة اخبارية عراقية مستقلة تنشر اخبار العراق السياسية والامنية والمحلية والاخبار الدولية\n\nلا تنتمي",
-      "sourceHost": "today-agency.net",
-      "contentChars": 99,
-      "arabicRatio": 1,
-      "relevanceNote": "카테고리 전용 검증 미적용",
-      "fetchedAt": "2026-12-10T18:42:05.361Z",
-      "translation": {
-        "status": "COMPLETED",
-        "translationStatus": "COMPLETED",
-        "pipelineVersion": "FULL_TRANSLATION_V1",
-        "method": "ARABIC_TITLE_AND_FULL_TEXT_TO_KOREAN",
-        "sourceContentHash": "285ba57785a8698df6fd0500ce9c55bdf699181695e360a7577c17d3aab271e7",
-        "sourceChars": 99,
-        "translatedChars": 52,
-        "fullTranslationGenerated": true,
-        "glossaryVersion": "2026-08-04.1",
-        "glossaryHash": "9af558a5c71f91db253a",
-        "preferredTermsSignature": "",
-        "preferredTermsApplied": [],
-        "model": "gpt-5.6-luna",
-        "chunkCount": 1,
-        "generatedAt": "2026-12-07T12:20:24.366Z",
-        "titleKo": "육군 참모총장, 해군 전력 강화와 영해 보호의 중요성 강조",
-        "fullTextKo": "이라크의 정치, 안보, 국내 소식과 국제 뉴스를 보도하는 독립 이라크 통신사\n\n소속되지 않는다"
-      },
-      "analysis": {
-        "status": "PENDING",
-        "category": "politics",
-        "recommendation": "USER_REVIEW_REQUIRED",
-        "relevanceScore": null,
-        "recommendationReason": ""
-      },
-      "selection": {
-        "selected": false,
-        "reportSection": null,
-        "displayOrder": null,
-        "userNote": ""
-      },
-      "importance": {
-        "score": 4,
-        "stars": 0.5,
-        "ratingScale": "0.5_TO_5_STARS",
-        "level": "LOW",
-        "levelKo": "낮음",
-        "reportStatus": "EXCLUDE",
-        "scoringMethod": "CATEGORY_RULES_STAR_V8",
-        "scoredAt": "2026-12-10T18:42:59.574Z",
-        "breakdown": {
-          "nationalImportance": 5,
-          "businessImpact": 0,
-          "politicalImpact": 0,
-          "reportValue": 3,
-          "sourceReliability": 4
-        },
-        "reportPriority": "REFERENCE",
-        "categoryRelevance": "LOW",
-        "businessRelevance": "LOW",
-        "reasonKo": "해당 카테고리의 핵심성·규모·기관 권한·보고서 활용가치를 종합 평가함",
-        "scoringVersion": 9,
-        "scoreFingerprint": "c26944be7ab7053cf3e4",
-        "ruleScore": 4,
-        "category": "politics",
-        "categoryFloor": 0,
-        "categoryFloorRule": "NONE",
-        "categoryFloorReasonKo": "",
-        "businessFloor": 0,
-        "businessFloorRule": "NONE",
-        "businessFloorReasonKo": "",
-        "floorScore": 0,
-        "floorRule": "NONE",
-        "floorReasonKo": "",
-        "aiScore": null,
-        "aiWeight": 0,
-        "ruleWeight": 1,
-        "aiModel": null,
-        "aiReportPriority": null,
-        "aiReasonKo": "",
-        "aiBreakdown": null
-      },
-      "eventGroup": {
-        "groupId": "event-qBFpANCfSwh6RP9X4t",
-        "representativeArticleId": "discovery-bXMepFflsy6Fdns2sK2RxmRo",
-        "isRepresentative": true,
-        "memberCount": 1,
-        "duplicateCount": 0
-      },
-      "contentHash": "285ba57785a8698df6fd0500ce9c55bdf699181695e360a7577c17d3aab271e7",
-      "contentCheckedAt": "2026-12-10T18:42:05.361Z",
-      "contentChanged": false,
-      "processingReused": true,
-      "categoryRouting": {
-        "from": "international",
-        "to": "politics",
-        "reason": "이라크가 직접 주체인 외교·정부·전략적 협력",
-        "locked": true,
-        "method": "STRICT_CATEGORY_GATE_V5"
-      }
-    },
-    {
-      "schemaVersion": "1.0",
       "articleId": "discovery-DwvYdb2i8uvTSU_RVVtDB7MV",
       "keywordId": "politics-pm-001",
       "category": "politics",
@@ -50468,14 +50322,14 @@
   },
   "iraqScopeGate": {
     "method": "EXACT_ARABIC_TOKEN_SCOPE_V3",
-    "before": 406,
-    "retained": 404,
-    "excluded": 2,
+    "before": 352,
+    "retained": 352,
+    "excluded": 0,
     "leadChars": 2200,
     "primaryForeignLeadChars": 900
   },
   "eventGrouping": {
-    "groupCount": 316,
+    "groupCount": 315,
     "duplicateGroupCount": 27,
     "duplicateArticleCount": 36,
     "maxHours": 72,
