@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-25T09:38:13.247Z",
+  "generatedAt": "2026-12-25T12:29:13.059Z",
   "lookbackDays": 14,
-  "count": 409,
+  "count": 407,
   "categoryCounts": {
-    "politics": 217,
+    "politics": 215,
     "security": 78,
     "economy": 80,
     "bismayah": 16,
@@ -816,9 +816,9 @@
       "contentCheckedAt": "2026-12-25T09:33:06.591Z",
       "contentChanged": false,
       "categoryRouting": {
-        "from": "international",
+        "from": "security",
         "to": "security",
-        "reason": "이라크 직접 연관 양자 안보·군사·국경·테러 대응",
+        "reason": "이라크 내 테러·치안·바그다드 시위 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       },
@@ -1099,9 +1099,9 @@
       "contentCheckedAt": "2026-12-25T09:33:07.661Z",
       "contentChanged": false,
       "categoryRouting": {
-        "from": "international",
+        "from": "politics",
         "to": "politics",
-        "reason": "이라크가 직접 주체인 외교·정부·전략적 협력",
+        "reason": "이라크 정치·정부·의회 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       },
@@ -1993,9 +1993,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -2500,9 +2500,9 @@
       "contentCheckedAt": "2026-12-25T09:33:09.194Z",
       "contentChanged": false,
       "categoryRouting": {
-        "from": "international",
+        "from": "politics",
         "to": "politics",
-        "reason": "이라크가 직접 주체인 외교·정부·전략적 협력",
+        "reason": "이라크 정치·정부·의회 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       },
@@ -4127,9 +4127,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -5270,147 +5270,6 @@
     },
     {
       "schemaVersion": "1.0",
-      "articleId": "discovery-bT-wnnF1Z6YXPBDTb6ZSTVaG",
-      "keywordId": "international-iran-001",
-      "category": "politics",
-      "priority": 95,
-      "queryArabic": "إيران العراق عقوبات نفوذ أمن",
-      "requiredTerms": [
-        "العراق"
-      ],
-      "optionalTerms": [
-        "إيران",
-        "عقوبات",
-        "الفصائل",
-        "النفوذ الإيراني",
-        "الحدود"
-      ],
-      "excludedTerms": [
-        "مباراة",
-        "مسلسل"
-      ],
-      "originalTitleArabic": "إيران والعراق... لا بد من الفراق",
-      "sourceArabic": "مجلة الأمان",
-      "sourceHomepage": "https://al-aman.com",
-      "publishedAt": "2026-12-23T22:47:21.000Z",
-      "descriptionArabic": "إيران والعراق... لا بد من الفراق مجلة الأمان",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMigANBVV95cUxQQ3l3T1BtUi1TRVJtZXhOWDVUSnZRaEJKdEtoX2VsaGR1YWdHeUNhMGktVXh0LUctZ05iQmlIRnc0bE9WSEVNbHVRdXRtWV82Q29yWDZzc1AybUpyRUNacjd3eUcwMUIyb0pQZ2ZGbGFoX0xpaTExRDRjRno5aEZkSlN0Y1hxd1dfek0zWk8weEdYWkRlczVqT0hLOHp0SkR3UUYzcHRVdTdWS3BWREd1UWhXUTA1X01fdHQ4dUNaRDNxeU9VZkhVUzZGZzB6WTNFWXVIcVRjUGRJSUFCcXBZcTFlRVhmQ2Fqc01CVlJPaTdVWU1iWGthbUlqbVd2S1BwMzZHQ2FFOElhdjNRVVJkaUxpaW1Nb3A4cks1bklXOUpuSmV2X2pUaExqME9fbGdTTFIxcTlGcWNYMVhhYmFVNS1qRnJLdVBQSjV5T2tNdEd1QW55SUQ2clhYZG5LTTRvNXpnTlZDMF9VYWNTMkN5UUhWZXhIVmVhWEt1b1lfZjM?oc=5",
-      "articleUrl": "https://al-aman.com/portal/ar-LB/%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A/6/c/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%84%D8%A7-%D8%A8%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D9%82/25920/",
-      "discoveryMethod": "google-news-rss",
-      "language": "ar",
-      "discoveryStatus": "DISCOVERED",
-      "urlStatus": "RESOLVED",
-      "contentStatus": "FULL_TEXT",
-      "officialSource": false,
-      "sourceReliability": "PUBLISHER",
-      "errorCode": null,
-      "discoveredAt": "2026-12-25T09:30:29.329Z",
-      "urlRecoveryMethod": null,
-      "titleSimilarity": null,
-      "urlResolutionMethod": "GOOGLE_NEWS_BATCHEXECUTE",
-      "resolvedAt": "2026-12-25T09:31:10.630Z",
-      "canonicalUrl": "http://al-aman.com/portal/ar-LB/%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A/6/c/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%84%D8%A7-%D8%A8%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D9%82/25920/",
-      "pagePublishedAt": "",
-      "originalTextArabic": "لم يعد بإمكان العراق تحمّل مزيد من التبعية لإيران؛ فالمسألة لم تعد مجرّد خلاف سياسي أو تباين في المواقف، [...]",
-      "sourceHost": "al-aman.com",
-      "contentChars": 110,
-      "arabicRatio": 1.0377,
-      "relevanceNote": "카테고리 전용 검증 미적용",
-      "fetchedAt": "2026-12-25T09:33:14.018Z",
-      "translation": {
-        "status": "COMPLETED",
-        "translationStatus": "COMPLETED",
-        "pipelineVersion": "FULL_TRANSLATION_V1",
-        "method": "ARABIC_TITLE_AND_FULL_TEXT_TO_KOREAN",
-        "sourceContentHash": "284dfb5f47fdd60214054182e41448680b051dc5044f75cee6b6c45bb6f0fb22",
-        "sourceChars": 110,
-        "translatedChars": 78,
-        "fullTranslationGenerated": true,
-        "glossaryVersion": "2026-08-04.1",
-        "glossaryHash": "9af558a5c71f91db253a",
-        "preferredTermsSignature": "",
-        "preferredTermsApplied": [],
-        "model": "gpt-5.6-luna",
-        "chunkCount": 1,
-        "generatedAt": "2026-12-18T08:52:30.435Z",
-        "titleKo": "이란과 이라크… 이제는 결별이 불가피하다",
-        "fullTextKo": "이라크는 더 이상 이란에 대한 추가적인 종속을 감당할 수 없게 됐다. 문제는 더 이상 단순한 정치적 갈등이나 입장 차이가 아니다. [...]"
-      },
-      "analysis": {
-        "status": "PENDING",
-        "category": "politics",
-        "recommendation": "USER_REVIEW_REQUIRED",
-        "relevanceScore": null,
-        "recommendationReason": ""
-      },
-      "selection": {
-        "selected": false,
-        "reportSection": null,
-        "displayOrder": null,
-        "userNote": ""
-      },
-      "importance": {
-        "score": 12,
-        "stars": 0.5,
-        "ratingScale": "0.5_TO_5_STARS",
-        "level": "LOW",
-        "levelKo": "낮음",
-        "reportStatus": "EXCLUDE",
-        "scoringMethod": "CATEGORY_RULES_STAR_V8",
-        "scoredAt": "2026-12-25T09:34:50.960Z",
-        "breakdown": {
-          "nationalImportance": 5,
-          "businessImpact": 0,
-          "politicalImpact": 0,
-          "reportValue": 3,
-          "sourceReliability": 4
-        },
-        "reportPriority": "REFERENCE",
-        "categoryRelevance": "LOW",
-        "businessRelevance": "LOW",
-        "reasonKo": "해당 카테고리의 핵심성·규모·기관 권한·보고서 활용가치를 종합 평가함",
-        "scoringVersion": 9,
-        "scoreFingerprint": "103afe8ce65084a483a6",
-        "ruleScore": 12,
-        "category": "politics",
-        "categoryFloor": 0,
-        "categoryFloorRule": "NONE",
-        "categoryFloorReasonKo": "",
-        "businessFloor": 0,
-        "businessFloorRule": "NONE",
-        "businessFloorReasonKo": "",
-        "floorScore": 0,
-        "floorRule": "NONE",
-        "floorReasonKo": "",
-        "aiScore": null,
-        "aiWeight": 0,
-        "ruleWeight": 1,
-        "aiModel": null,
-        "aiReportPriority": null,
-        "aiReasonKo": "",
-        "aiBreakdown": null
-      },
-      "eventGroup": {
-        "groupId": "event-kSjMnOD-aFkxC8Z-7o",
-        "representativeArticleId": "discovery-bT-wnnF1Z6YXPBDTb6ZSTVaG",
-        "isRepresentative": true,
-        "memberCount": 1,
-        "duplicateCount": 0
-      },
-      "contentHash": "284dfb5f47fdd60214054182e41448680b051dc5044f75cee6b6c45bb6f0fb22",
-      "contentCheckedAt": "2026-12-25T09:33:14.018Z",
-      "contentChanged": false,
-      "processingReused": true,
-      "categoryRouting": {
-        "from": "international",
-        "to": "politics",
-        "reason": "이라크가 직접 주체인 외교·정부·전략적 협력",
-        "locked": true,
-        "method": "STRICT_CATEGORY_GATE_V5"
-      }
-    },
-    {
-      "schemaVersion": "1.0",
       "articleId": "discovery-ylSNK0LfdP6hCgMtDnMshPkZ",
       "keywordId": "security-armed-001",
       "category": "security",
@@ -5976,9 +5835,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -6548,9 +6407,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -6692,9 +6551,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -6830,9 +6689,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -9406,146 +9265,6 @@
         "aiBreakdown": null
       },
       "processingReused": true
-    },
-    {
-      "schemaVersion": "1.0",
-      "articleId": "discovery-qpYBIjEpkZPTydxWjt9uIOwm",
-      "keywordId": "international-us-001",
-      "category": "politics",
-      "priority": 96,
-      "queryArabic": "(الولايات المتحدة OR واشنطن) العراق انسحاب القوات",
-      "requiredTerms": [
-        "العراق"
-      ],
-      "optionalTerms": [
-        "انسحاب القوات",
-        "القوات الأميركية",
-        "التحالف الدولي",
-        "قاعدة عسكرية"
-      ],
-      "excludedTerms": [
-        "رياضة",
-        "فن"
-      ],
-      "originalTitleArabic": "العراق ساحة للرد الإيراني؟ تقرير يكشف تحركات فيلق القدس",
-      "sourceArabic": "بوابة الحركات الاسلامية",
-      "sourceHomepage": "https://www.islamist-movements.com",
-      "publishedAt": "2026-12-23T11:29:00.000Z",
-      "descriptionArabic": "العراق ساحة للرد الإيراني؟ تقرير يكشف تحركات فيلق القدس بوابة الحركات الاسلامية",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtaUZtSnZwclF2WXFvU3dJb1UwUjF1SDhSN1cwNjhZMmhnRWxzYVcySnNxSWE0LXJSWk5BbVg2c0JQYmRfVjZmXzd1WktRSjlzTEE?oc=5",
-      "articleUrl": "https://www.islamist-movements.com/74584",
-      "discoveryMethod": "google-news-rss",
-      "language": "ar",
-      "discoveryStatus": "DISCOVERED",
-      "urlStatus": "RESOLVED",
-      "contentStatus": "FULL_TEXT",
-      "officialSource": false,
-      "sourceReliability": "PUBLISHER",
-      "errorCode": null,
-      "discoveredAt": "2026-12-25T09:30:29.344Z",
-      "urlRecoveryMethod": null,
-      "titleSimilarity": null,
-      "urlResolutionMethod": "GOOGLE_NEWS_BATCHEXECUTE",
-      "resolvedAt": "2026-12-25T09:31:22.261Z",
-      "canonicalUrl": "http://www.islamist-movements.com/74584",
-      "pagePublishedAt": "",
-      "originalTextArabic": "كشف تقرير صادر عن معهد دراسة الحرب أن إيران دفعت بضباط من فيلق القدس التابع للحرس الثوري إلى العراق، في مهمة تهدف إلى مساعدة كتائب حزب الله على مواجهة ضغوط الحكومة العراقية، والاستعداد لاحتمال تعرض ...",
-      "sourceHost": "islamist-movements.com",
-      "contentChars": 201,
-      "arabicRatio": 1.0145,
-      "relevanceNote": "카테고리 전용 검증 미적용",
-      "fetchedAt": "2026-12-25T09:33:19.468Z",
-      "translation": {
-        "status": "COMPLETED",
-        "translationStatus": "COMPLETED",
-        "pipelineVersion": "FULL_TRANSLATION_V1",
-        "method": "ARABIC_TITLE_AND_FULL_TEXT_TO_KOREAN",
-        "sourceContentHash": "7e62f5bc8ca6d92b4e68878de468b921e0a1bb02d037acbf4bd2c5e270e17e47",
-        "sourceChars": 201,
-        "translatedChars": 115,
-        "fullTranslationGenerated": true,
-        "glossaryVersion": "2026-08-04.1",
-        "glossaryHash": "9af558a5c71f91db253a",
-        "preferredTermsSignature": "",
-        "preferredTermsApplied": [],
-        "model": "gpt-5.6-luna",
-        "chunkCount": 1,
-        "generatedAt": "2026-12-25T00:47:42.196Z",
-        "titleKo": "이라크, 이란의 보복 무대인가? 보고서가 밝힌 쿠드스군의 움직임",
-        "fullTextKo": "전쟁연구소가 발간한 보고서에 따르면, 이란은 이라크 정부의 압박에 대응하는 헤즈볼라 여단을 지원하고, 공격을 받을 가능성에 대비하는 임무를 위해 이란혁명수비대 산하 쿠드스군 장교들을 이라크에 파견했다 ..."
-      },
-      "analysis": {
-        "status": "PENDING",
-        "category": "politics",
-        "recommendation": "USER_REVIEW_REQUIRED",
-        "relevanceScore": null,
-        "recommendationReason": ""
-      },
-      "selection": {
-        "selected": false,
-        "reportSection": null,
-        "displayOrder": null,
-        "userNote": ""
-      },
-      "importance": {
-        "score": 12,
-        "stars": 0.5,
-        "ratingScale": "0.5_TO_5_STARS",
-        "level": "LOW",
-        "levelKo": "낮음",
-        "reportStatus": "EXCLUDE",
-        "scoringMethod": "CATEGORY_RULES_STAR_V8",
-        "scoredAt": "2026-12-25T09:34:50.960Z",
-        "breakdown": {
-          "nationalImportance": 5,
-          "businessImpact": 0,
-          "politicalImpact": 0,
-          "reportValue": 3,
-          "sourceReliability": 4
-        },
-        "reportPriority": "REFERENCE",
-        "categoryRelevance": "LOW",
-        "businessRelevance": "LOW",
-        "reasonKo": "해당 카테고리의 핵심성·규모·기관 권한·보고서 활용가치를 종합 평가함",
-        "scoringVersion": 9,
-        "scoreFingerprint": "188103b7f00139bf2b86",
-        "ruleScore": 12,
-        "category": "politics",
-        "categoryFloor": 0,
-        "categoryFloorRule": "NONE",
-        "categoryFloorReasonKo": "",
-        "businessFloor": 0,
-        "businessFloorRule": "NONE",
-        "businessFloorReasonKo": "",
-        "floorScore": 0,
-        "floorRule": "NONE",
-        "floorReasonKo": "",
-        "aiScore": null,
-        "aiWeight": 0,
-        "ruleWeight": 1,
-        "aiModel": null,
-        "aiReportPriority": null,
-        "aiReasonKo": "",
-        "aiBreakdown": null
-      },
-      "eventGroup": {
-        "groupId": "event-IJoMUB2fPv0nrKtBH-",
-        "representativeArticleId": "discovery-qpYBIjEpkZPTydxWjt9uIOwm",
-        "isRepresentative": true,
-        "memberCount": 1,
-        "duplicateCount": 0
-      },
-      "contentHash": "7e62f5bc8ca6d92b4e68878de468b921e0a1bb02d037acbf4bd2c5e270e17e47",
-      "contentCheckedAt": "2026-12-25T09:33:19.468Z",
-      "contentChanged": false,
-      "processingReused": true,
-      "categoryRouting": {
-        "from": "international",
-        "to": "politics",
-        "reason": "이라크가 직접 주체인 외교·정부·전략적 협력",
-        "locked": true,
-        "method": "STRICT_CATEGORY_GATE_V5"
-      }
     },
     {
       "schemaVersion": "1.0",
@@ -12553,9 +12272,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -16493,9 +16212,9 @@
       "contentChanged": true,
       "processingReused": false,
       "categoryRouting": {
-        "from": "international",
+        "from": "security",
         "to": "security",
-        "reason": "이라크 직접 연관 양자 안보·군사·국경·테러 대응",
+        "reason": "이라크 내 테러·치안·바그다드 시위 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       },
@@ -17236,16 +16955,11 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "politics",
+        "from": "economy",
         "to": "economy",
-        "reason": "iraq-government-housing-policy",
-        "scores": {
-          "economyHeadline": 1,
-          "governmentHousing": true
-        },
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
-        "method": "DIRECT_IRAQ_INTERNATIONAL_ROUTER_V1",
-        "routedAt": "2026-12-25T09:33:45.667Z"
+        "method": "STRICT_CATEGORY_GATE_V5"
       }
     },
     {
@@ -18806,9 +18520,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -24786,9 +24500,9 @@
       "contentChanged": true,
       "processingReused": false,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       },
@@ -26973,9 +26687,9 @@
       "contentChanged": true,
       "processingReused": false,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       },
@@ -29905,9 +29619,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -36207,9 +35921,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -42561,9 +42275,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -50428,9 +50142,9 @@
       "contentChanged": true,
       "processingReused": false,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       },
@@ -58632,14 +58346,14 @@
   },
   "iraqScopeGate": {
     "method": "EXACT_ARABIC_TOKEN_SCOPE_V3",
-    "before": 460,
-    "retained": 457,
-    "excluded": 3,
+    "before": 409,
+    "retained": 409,
+    "excluded": 0,
     "leadChars": 2200,
     "primaryForeignLeadChars": 900
   },
   "eventGrouping": {
-    "groupCount": 373,
+    "groupCount": 371,
     "duplicateGroupCount": 28,
     "duplicateArticleCount": 36,
     "maxHours": 72,
