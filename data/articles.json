@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-27T09:37:06.136Z",
+  "generatedAt": "2026-12-27T11:57:48.281Z",
   "lookbackDays": 14,
-  "count": 435,
+  "count": 432,
   "categoryCounts": {
     "economy": 77,
-    "politics": 248,
+    "politics": 245,
     "bismayah": 15,
     "international": 18,
     "security": 77
@@ -132,9 +132,9 @@
       "contentCheckedAt": "2026-12-27T09:31:01.885Z",
       "contentChanged": false,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       },
@@ -8294,9 +8294,9 @@
       "contentChanged": true,
       "processingReused": false,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       },
@@ -11458,9 +11458,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "politics",
         "to": "politics",
-        "reason": "이라크가 직접 주체인 외교·정부·전략적 협력",
+        "reason": "이라크 정치·정부·의회 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -12304,9 +12304,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -14845,9 +14845,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -16130,147 +16130,6 @@
     },
     {
       "schemaVersion": "1.0",
-      "articleId": "discovery-bT-wnnF1Z6YXPBDTb6ZSTVaG",
-      "keywordId": "international-iran-001",
-      "category": "politics",
-      "priority": 95,
-      "queryArabic": "إيران العراق عقوبات نفوذ أمن",
-      "requiredTerms": [
-        "العراق"
-      ],
-      "optionalTerms": [
-        "إيران",
-        "عقوبات",
-        "الفصائل",
-        "النفوذ الإيراني",
-        "الحدود"
-      ],
-      "excludedTerms": [
-        "مباراة",
-        "مسلسل"
-      ],
-      "originalTitleArabic": "إيران والعراق... لا بد من الفراق",
-      "sourceArabic": "مجلة الأمان",
-      "sourceHomepage": "https://al-aman.com",
-      "publishedAt": "2026-12-23T22:47:21.000Z",
-      "descriptionArabic": "إيران والعراق... لا بد من الفراق مجلة الأمان",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMigANBVV95cUxQQ3l3T1BtUi1TRVJtZXhOWDVUSnZRaEJKdEtoX2VsaGR1YWdHeUNhMGktVXh0LUctZ05iQmlIRnc0bE9WSEVNbHVRdXRtWV82Q29yWDZzc1AybUpyRUNacjd3eUcwMUIyb0pQZ2ZGbGFoX0xpaTExRDRjRno5aEZkSlN0Y1hxd1dfek0zWk8weEdYWkRlczVqT0hLOHp0SkR3UUYzcHRVdTdWS3BWREd1UWhXUTA1X01fdHQ4dUNaRDNxeU9VZkhVUzZGZzB6WTNFWXVIcVRjUGRJSUFCcXBZcTFlRVhmQ2Fqc01CVlJPaTdVWU1iWGthbUlqbVd2S1BwMzZHQ2FFOElhdjNRVVJkaUxpaW1Nb3A4cks1bklXOUpuSmV2X2pUaExqME9fbGdTTFIxcTlGcWNYMVhhYmFVNS1qRnJLdVBQSjV5T2tNdEd1QW55SUQ2clhYZG5LTTRvNXpnTlZDMF9VYWNTMkN5UUhWZXhIVmVhWEt1b1lfZjM?oc=5",
-      "articleUrl": "https://al-aman.com/portal/ar-LB/%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A/6/c/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%84%D8%A7-%D8%A8%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D9%82/25920/",
-      "discoveryMethod": "google-news-rss",
-      "language": "ar",
-      "discoveryStatus": "DISCOVERED",
-      "urlStatus": "RESOLVED",
-      "contentStatus": "FULL_TEXT",
-      "officialSource": false,
-      "sourceReliability": "PUBLISHER",
-      "errorCode": null,
-      "discoveredAt": "2026-12-27T09:27:48.501Z",
-      "urlRecoveryMethod": null,
-      "titleSimilarity": null,
-      "urlResolutionMethod": "GOOGLE_NEWS_BATCHEXECUTE",
-      "resolvedAt": "2026-12-27T09:29:12.982Z",
-      "canonicalUrl": "http://al-aman.com/portal/ar-LB/%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A/6/c/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%84%D8%A7-%D8%A8%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D9%82/25920/",
-      "pagePublishedAt": "",
-      "originalTextArabic": "لم يعد بإمكان العراق تحمّل مزيد من التبعية لإيران؛ فالمسألة لم تعد مجرّد خلاف سياسي أو تباين في المواقف، [...]",
-      "sourceHost": "al-aman.com",
-      "contentChars": 110,
-      "arabicRatio": 1.0377,
-      "relevanceNote": "카테고리 전용 검증 미적용",
-      "fetchedAt": "2026-12-27T09:31:24.976Z",
-      "translation": {
-        "status": "COMPLETED",
-        "translationStatus": "COMPLETED",
-        "pipelineVersion": "FULL_TRANSLATION_V1",
-        "method": "ARABIC_TITLE_AND_FULL_TEXT_TO_KOREAN",
-        "sourceContentHash": "284dfb5f47fdd60214054182e41448680b051dc5044f75cee6b6c45bb6f0fb22",
-        "sourceChars": 110,
-        "translatedChars": 78,
-        "fullTranslationGenerated": true,
-        "glossaryVersion": "2026-08-04.1",
-        "glossaryHash": "9af558a5c71f91db253a",
-        "preferredTermsSignature": "",
-        "preferredTermsApplied": [],
-        "model": "gpt-5.6-luna",
-        "chunkCount": 1,
-        "generatedAt": "2026-12-18T08:52:30.435Z",
-        "titleKo": "이란과 이라크… 이제는 결별이 불가피하다",
-        "fullTextKo": "이라크는 더 이상 이란에 대한 추가적인 종속을 감당할 수 없게 됐다. 문제는 더 이상 단순한 정치적 갈등이나 입장 차이가 아니다. [...]"
-      },
-      "analysis": {
-        "status": "PENDING",
-        "category": "politics",
-        "recommendation": "USER_REVIEW_REQUIRED",
-        "relevanceScore": null,
-        "recommendationReason": ""
-      },
-      "selection": {
-        "selected": false,
-        "reportSection": null,
-        "displayOrder": null,
-        "userNote": ""
-      },
-      "importance": {
-        "score": 12,
-        "stars": 0.5,
-        "ratingScale": "0.5_TO_5_STARS",
-        "level": "LOW",
-        "levelKo": "낮음",
-        "reportStatus": "EXCLUDE",
-        "scoringMethod": "CATEGORY_RULES_STAR_V8",
-        "scoredAt": "2026-12-27T09:33:02.266Z",
-        "breakdown": {
-          "nationalImportance": 5,
-          "businessImpact": 0,
-          "politicalImpact": 0,
-          "reportValue": 3,
-          "sourceReliability": 4
-        },
-        "reportPriority": "REFERENCE",
-        "categoryRelevance": "LOW",
-        "businessRelevance": "LOW",
-        "reasonKo": "해당 카테고리의 핵심성·규모·기관 권한·보고서 활용가치를 종합 평가함",
-        "scoringVersion": 9,
-        "scoreFingerprint": "103afe8ce65084a483a6",
-        "ruleScore": 12,
-        "category": "politics",
-        "categoryFloor": 0,
-        "categoryFloorRule": "NONE",
-        "categoryFloorReasonKo": "",
-        "businessFloor": 0,
-        "businessFloorRule": "NONE",
-        "businessFloorReasonKo": "",
-        "floorScore": 0,
-        "floorRule": "NONE",
-        "floorReasonKo": "",
-        "aiScore": null,
-        "aiWeight": 0,
-        "ruleWeight": 1,
-        "aiModel": null,
-        "aiReportPriority": null,
-        "aiReasonKo": "",
-        "aiBreakdown": null
-      },
-      "eventGroup": {
-        "groupId": "event-kSjMnOD-aFkxC8Z-7o",
-        "representativeArticleId": "discovery-bT-wnnF1Z6YXPBDTb6ZSTVaG",
-        "isRepresentative": true,
-        "memberCount": 1,
-        "duplicateCount": 0
-      },
-      "contentHash": "284dfb5f47fdd60214054182e41448680b051dc5044f75cee6b6c45bb6f0fb22",
-      "contentCheckedAt": "2026-12-27T09:31:24.976Z",
-      "contentChanged": false,
-      "processingReused": true,
-      "categoryRouting": {
-        "from": "international",
-        "to": "politics",
-        "reason": "이라크가 직접 주체인 외교·정부·전략적 협력",
-        "locked": true,
-        "method": "STRICT_CATEGORY_GATE_V5"
-      }
-    },
-    {
-      "schemaVersion": "1.0",
       "articleId": "discovery-ylSNK0LfdP6hCgMtDnMshPkZ",
       "keywordId": "security-armed-001",
       "category": "security",
@@ -16850,9 +16709,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -17559,9 +17418,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -18219,9 +18078,9 @@
       "contentCheckedAt": "2026-12-27T09:31:26.197Z",
       "contentChanged": false,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       },
@@ -20422,146 +20281,6 @@
     },
     {
       "schemaVersion": "1.0",
-      "articleId": "discovery-qpYBIjEpkZPTydxWjt9uIOwm",
-      "keywordId": "international-us-001",
-      "category": "politics",
-      "priority": 96,
-      "queryArabic": "(الولايات المتحدة OR واشنطن) العراق انسحاب القوات",
-      "requiredTerms": [
-        "العراق"
-      ],
-      "optionalTerms": [
-        "انسحاب القوات",
-        "القوات الأميركية",
-        "التحالف الدولي",
-        "قاعدة عسكرية"
-      ],
-      "excludedTerms": [
-        "رياضة",
-        "فن"
-      ],
-      "originalTitleArabic": "العراق ساحة للرد الإيراني؟ تقرير يكشف تحركات فيلق القدس",
-      "sourceArabic": "بوابة الحركات الاسلامية",
-      "sourceHomepage": "https://www.islamist-movements.com",
-      "publishedAt": "2026-12-23T11:29:00.000Z",
-      "descriptionArabic": "العراق ساحة للرد الإيراني؟ تقرير يكشف تحركات فيلق القدس بوابة الحركات الاسلامية",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtaUZtSnZwclF2WXFvU3dJb1UwUjF1SDhSN1cwNjhZMmhnRWxzYVcySnNxSWE0LXJSWk5BbVg2c0JQYmRfVjZmXzd1WktRSjlzTEE?oc=5",
-      "articleUrl": "https://www.islamist-movements.com/74584",
-      "discoveryMethod": "google-news-rss",
-      "language": "ar",
-      "discoveryStatus": "DISCOVERED",
-      "urlStatus": "RESOLVED",
-      "contentStatus": "FULL_TEXT",
-      "officialSource": false,
-      "sourceReliability": "PUBLISHER",
-      "errorCode": null,
-      "discoveredAt": "2026-12-27T09:27:48.520Z",
-      "urlRecoveryMethod": null,
-      "titleSimilarity": null,
-      "urlResolutionMethod": "GOOGLE_NEWS_BATCHEXECUTE",
-      "resolvedAt": "2026-12-27T09:29:25.259Z",
-      "canonicalUrl": "http://www.islamist-movements.com/74584",
-      "pagePublishedAt": "",
-      "originalTextArabic": "كشف تقرير صادر عن معهد دراسة الحرب أن إيران دفعت بضباط من فيلق القدس التابع للحرس الثوري إلى العراق، في مهمة تهدف إلى مساعدة كتائب حزب الله على مواجهة ضغوط الحكومة العراقية، والاستعداد لاحتمال تعرض ...",
-      "sourceHost": "islamist-movements.com",
-      "contentChars": 201,
-      "arabicRatio": 1.0145,
-      "relevanceNote": "카테고리 전용 검증 미적용",
-      "fetchedAt": "2026-12-27T09:31:26.797Z",
-      "translation": {
-        "status": "COMPLETED",
-        "translationStatus": "COMPLETED",
-        "pipelineVersion": "FULL_TRANSLATION_V1",
-        "method": "ARABIC_TITLE_AND_FULL_TEXT_TO_KOREAN",
-        "sourceContentHash": "7e62f5bc8ca6d92b4e68878de468b921e0a1bb02d037acbf4bd2c5e270e17e47",
-        "sourceChars": 201,
-        "translatedChars": 115,
-        "fullTranslationGenerated": true,
-        "glossaryVersion": "2026-08-04.1",
-        "glossaryHash": "9af558a5c71f91db253a",
-        "preferredTermsSignature": "",
-        "preferredTermsApplied": [],
-        "model": "gpt-5.6-luna",
-        "chunkCount": 1,
-        "generatedAt": "2026-12-25T00:47:42.196Z",
-        "titleKo": "이라크, 이란의 보복 무대인가? 보고서가 밝힌 쿠드스군의 움직임",
-        "fullTextKo": "전쟁연구소가 발간한 보고서에 따르면, 이란은 이라크 정부의 압박에 대응하는 헤즈볼라 여단을 지원하고, 공격을 받을 가능성에 대비하는 임무를 위해 이란혁명수비대 산하 쿠드스군 장교들을 이라크에 파견했다 ..."
-      },
-      "analysis": {
-        "status": "PENDING",
-        "category": "politics",
-        "recommendation": "USER_REVIEW_REQUIRED",
-        "relevanceScore": null,
-        "recommendationReason": ""
-      },
-      "selection": {
-        "selected": false,
-        "reportSection": null,
-        "displayOrder": null,
-        "userNote": ""
-      },
-      "importance": {
-        "score": 12,
-        "stars": 0.5,
-        "ratingScale": "0.5_TO_5_STARS",
-        "level": "LOW",
-        "levelKo": "낮음",
-        "reportStatus": "EXCLUDE",
-        "scoringMethod": "CATEGORY_RULES_STAR_V8",
-        "scoredAt": "2026-12-27T09:33:02.266Z",
-        "breakdown": {
-          "nationalImportance": 5,
-          "businessImpact": 0,
-          "politicalImpact": 0,
-          "reportValue": 3,
-          "sourceReliability": 4
-        },
-        "reportPriority": "REFERENCE",
-        "categoryRelevance": "LOW",
-        "businessRelevance": "LOW",
-        "reasonKo": "해당 카테고리의 핵심성·규모·기관 권한·보고서 활용가치를 종합 평가함",
-        "scoringVersion": 9,
-        "scoreFingerprint": "188103b7f00139bf2b86",
-        "ruleScore": 12,
-        "category": "politics",
-        "categoryFloor": 0,
-        "categoryFloorRule": "NONE",
-        "categoryFloorReasonKo": "",
-        "businessFloor": 0,
-        "businessFloorRule": "NONE",
-        "businessFloorReasonKo": "",
-        "floorScore": 0,
-        "floorRule": "NONE",
-        "floorReasonKo": "",
-        "aiScore": null,
-        "aiWeight": 0,
-        "ruleWeight": 1,
-        "aiModel": null,
-        "aiReportPriority": null,
-        "aiReasonKo": "",
-        "aiBreakdown": null
-      },
-      "eventGroup": {
-        "groupId": "event-IJoMUB2fPv0nrKtBH-",
-        "representativeArticleId": "discovery-qpYBIjEpkZPTydxWjt9uIOwm",
-        "isRepresentative": true,
-        "memberCount": 1,
-        "duplicateCount": 0
-      },
-      "contentHash": "7e62f5bc8ca6d92b4e68878de468b921e0a1bb02d037acbf4bd2c5e270e17e47",
-      "contentCheckedAt": "2026-12-27T09:31:26.797Z",
-      "contentChanged": false,
-      "processingReused": true,
-      "categoryRouting": {
-        "from": "international",
-        "to": "politics",
-        "reason": "이라크가 직접 주체인 외교·정부·전략적 협력",
-        "locked": true,
-        "method": "STRICT_CATEGORY_GATE_V5"
-      }
-    },
-    {
-      "schemaVersion": "1.0",
       "articleId": "discovery-N4eAB6CKTw1w_HOOHNdkNl2c",
       "keywordId": "international-turkey-001",
       "category": "economy",
@@ -21010,146 +20729,6 @@
         "aiBreakdown": null
       },
       "processingReused": true
-    },
-    {
-      "schemaVersion": "1.0",
-      "articleId": "discovery-LBkQiRVwSTIwbXWSOCtjUCym",
-      "keywordId": "international-hormuz-001",
-      "category": "politics",
-      "priority": 97,
-      "queryArabic": "مضيق هرمز العراق صادرات النفط الملاحة",
-      "requiredTerms": [
-        "العراق"
-      ],
-      "optionalTerms": [
-        "مضيق هرمز",
-        "صادرات النفط",
-        "الملاحة",
-        "ناقلات النفط"
-      ],
-      "excludedTerms": [],
-      "originalTitleArabic": "ضربة أميركية تعطل سفينة بخليج عمان... وهجمات قبالة العراق",
-      "sourceArabic": "اندبندنت عربية",
-      "sourceHomepage": "https://www.independentarabia.com",
-      "publishedAt": "2026-12-23T04:19:18.000Z",
-      "descriptionArabic": "ضربة أميركية تعطل سفينة بخليج عمان... وهجمات قبالة العراق اندبندنت عربية",
-      "discoveryUrl": "https://news.google.com/rss/articles/CBMitwRBVV95cUxQMGRFQTgzOTBUcS1MTzZkaDNGRmY0Mm1kMi1abTVYOVM2SnVtU1VlbW1rY3F4dDExSWxGWU5uREx5NUZVdjMwU0xzamh6VlNNdjFpaDZJM0tUemtCUkJzUThwQi1UQ0tKOEFCV1BWSXVkMk50UnJqdDJlaDNEOWNHQUJNZTNra1dOa2pyUU5NNzNUaWVlM3laeHJuWTlIRDlWLWVrYUkyNDVJam9aZmJYUVlfbTlOM3BscExlN3p3Zml4a0NYS2V6U3lLVjJQYnZqak52QS0xSDZadzBMamY0ang4cGRNWGNuLVl3cm9vcHRGYm03NnJDUE5PTE1FcEtTUngza1FzazhpS0x5dWNpUDlUZUVLZTNEY0xzMk5WckpYU3BuV1l6cllTMDlwRVh6OV9JcE5zd0t5bE80N2dIbVpwZmhFYV9ETWU3enJwQk9QU1FqYU5Fbk1MMVY5SUE0RktpdXpQR1pvZC0xNjJJd04wRmxUWDJSd3UxVVVWZjJtbVY2NnlfUVlrMmZuZ2p1a3d3eEJXbFBpQnZ5U29QTXdBN0ZOWEFtZmpOSUJMalQ4UW1WeTZkZ3Z2U0FGQlhKQ0REa3kwdHBKSHBtUnZhZ04zNENaSXh0MlJUUXRBZmoxWE9tZWtOZFQ1NmxmcXlTbGIxQTAyQzRaRE8yX3BTNWZQckNaMDZUaElqaUx3aGl4eGswS3JfaHdGX0VxdUJtWG1DVzU4YmstSENKMWU5bkJKS0NObFU?oc=5",
-      "articleUrl": "https://www.independentarabia.com/node/665813/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9/%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A7%D8%AA/%D8%B6%D8%B1%D8%A8%D8%A9-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%AA%D8%B9%D8%B7%D9%84-%D8%B3%D9%81%D9%8A%D9%86%D8%A9-%D8%A8%D8%AE%D9%84%D9%8A%D8%AC-%D8%B9%D9%85%D8%A7%D9%86-%D9%88%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
-      "discoveryMethod": "google-news-rss",
-      "language": "ar",
-      "discoveryStatus": "DISCOVERED",
-      "urlStatus": "RESOLVED",
-      "contentStatus": "FULL_TEXT",
-      "officialSource": false,
-      "sourceReliability": "PUBLISHER",
-      "errorCode": null,
-      "discoveredAt": "2026-12-27T09:27:48.851Z",
-      "urlRecoveryMethod": null,
-      "titleSimilarity": null,
-      "urlResolutionMethod": "GOOGLE_NEWS_BATCHEXECUTE",
-      "resolvedAt": "2026-12-27T09:29:27.990Z",
-      "canonicalUrl": "https://www.independentarabia.com/node/665813/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9/%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A7%D8%AA/%D8%B6%D8%B1%D8%A8%D8%A9-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%AA%D8%B9%D8%B7%D9%84-%D8%B3%D9%81%D9%8A%D9%86%D8%A9-%D8%A8%D8%AE%D9%84%D9%8A%D8%AC-%D8%B9%D9%85%D8%A7%D9%86-%D9%88%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
-      "pagePublishedAt": "2026-12-23T04:19:18.000Z",
-      "originalTextArabic": "\"سنتكوم\" تستهدف \"كين جي\" لمحاولتها خرق الحصار البحري... ومتخصصون يرجحون وقوف إيران وراء استهداف 7 ناقلات نفط\n\nغيرت الولايات المتحدة مسار 175 سفينة تجارية وعطلت ثماني سفن أخرى منذ يوليو، في إطار الحصار البحري الذي تفرضه على الموانئ الإيرانية (سنتكوم)\n\nملخص\n\nأعلنت القيادة المركزية الأميركية (سنتكوم) تعطيل السفينة التجارية \"كين جي\" (ترفع علم بنما) بضربة جوية في خليج عُمان، أمس الثلاثاء، بذخائر دقيقة التوجيه، بدعوى محاولتها المتكررة خرق الحصار البحري المفروض على الموانئ الإيرانية منذ يوليو الماضي، في إطار عمليات أسفرت عن تغيير مسار 175 سفينة وتعطيل ثمانٍ أخرى. وبالتوازي، رجّح متخصصون في الملاحة وقوف إيران وراء هجمات استهدفت سبع ناقلات نفط في الأقل قبالة سواحل العراق خلال نحو أسبوع بهدف إبطاء صادرات النفط العراقية كـ\"ورقة ضغط\" على واشنطن وبغداد.\n\nشنت طائرة حربية أميركية ضربة على سفينة تجارية في خليج عمان أمس الثلاثاء مما أدى إلى تعطيلها، بعدما حاولت السفينة خرق الحصار البحري الذي تفرضه واشنطن على الموانئ الإيرانية، وفق ما ذكر الجيش الأميركي.\n\nوقالت القيادة المركزية الأميركية (سنتكوم) على \"إكس\": \"عطلت القوات الأميركية سفينة تجارية في خليج عمان في الـ22 من ديسمبر (كانون الأول) الجاري، وذلك بعد محاولات متكررة من طاقم السفينة لخرق الحصار البحري المفروض على إيران\".\n\nوأوضحت \"استخدمت طائرة عسكرية أميركية ذخائر دقيقة التوجيه لتعطيل السفينة كين جي، التي ترفع علم بنما مما أدى إلى شل نظام الدفع في السفينة بالكامل دون إلحاق أي ضرر بطاقمها\".\n\nوغيرت الولايات المتحدة التي شنت هجوماً على إيران في الـ28 من فبراير (شباط) الماضي بالاشتراك مع إسرائيل أدى إلى اندلاع حرب ما زالت مستمرة، مسار 175 سفينة تجارية وعطلت ثماني سفن أخرى منذ يوليو (تموز) الماضي، في إطار الحصار البحري الذي تفرضه على الموانئ الإيرانية.\n\nالاتهامات تحاصر إيران\n\nمن ناحية أخرى، رجح متخصصون في الملاحة البحرية لوكالة الصحافة الفرنسية أمس الثلاثاء أن إيران تقف وراء هجمات لم تعلن أي جهة مسؤوليتها عنها، استهدفت سفناً قبالة العراق في الأيام الأخيرة، وذلك في إطار مساعي طهران لفرض مزيد من الضغط على صادرات النفط والحكومة العراقية.\n\nوخلال نحو أسبوع تعرضت سبع ناقلات نفط في الأقل لهجمات في سواحل العراق ، الواقع عند الطرف الشمالي من مياه الخليج التي تمثل منفذه البحري الوحيد، وتفضي إلى مضيق هرمز.\n\nولم تحدد السلطات العراقية بعد الجهة المسؤولة عن الهجمات، إلا أن متخصصين في شؤون الملاحة البحرية أفادوا الصحافة الفرنسية بأن طبيعتها تتسق مع نمط الهجمات التي تنفذها إيران.\n\nوقال المدير البحري للرابطة الدولية لمالكي ناقلات النفط المستقلين (INTERTANKO) فيليب بيلشر \"لم تعلن أي جهة مسؤوليتها عن الهجمات، لكنها تتماشى مع نمط الهجمات الإيرانية التي تستهدف الملاحة البحرية، والتي نراها في مناطق أخرى من الخليج ومضيق هرمز\".\n\nبدوره، رجح المحلل لدى شركة فانغارد البريطانية للأمن البحري بارون غوبتا وقوف إيران وراء هذه الهجمات، وليس الفصائل العراقية التي تحظى بدعمها.\n\nوتعرضت ناقلتان أمس الثلاثاء لهجمات بمسيرات قبالة العراق.\n\nوأفاد مصدر أمني عراقي بأن \"مسيرتين مقبلتين من الجانب الإيراني\" أصابتا الناقلة أوفيليا1 (OPHELIA1)، التي سقط عليها حطام مسيرة في هجوم آخر الأحد قبالة العراق، وترفع السفينة علم بنما، بحسب موقع \"مارين ترافيك\" لتتبع حركة الملاحة البحرية.\n\nوأعلنت خلية الإعلام الأمني العراقية أنه في \"الساعة 12:36 (09:36 ت غ) من ظهر أمس الثلاثاء، تعرضت الناقلة أم تي ترايدنت 9 (MT TRIDENT 9) لهجوم بطائرة مسيرة أثناء وجودها ضمن المياه الإقليمية\" استهدف الجانب الأيمن من جسر قيادتها، وتحمل السفينة علم جزر مارشال بحسب \"مارين ترافيك\".\n\nوأضافت أن الكشف الميداني أسفر عن \"العثور على جسم مشبوه يعتقد أنه قنبلة لم تنفجر على سطح السفينة\"، مؤكدة \"استمرار التحقيقات للوقوف على ملابسات الحادثة والجهة المسؤولة عنها\".\n\n\"ورقة ضغط على واشنطن\"\n\nأشارت محللة أخطار التجارة في شركة كبلر المتخصصة في تتبع حركة الملاحة البحرية آنا سوباسيتش إلى أن الهجمات التي وقعت على بعد مئات الكيلومترات من مضيق هرمز تتركز بصورة ملحوظة حول موقع تحميل الصادرات النفطية العراقية.\n\nوأورد غوبتا أن \"القاسم المشترك بين هذه السفن هو ارتباطها بعمليات تصدير النفط العراقي\".\n\nيحتوي هذا القسم على المقلات ذات صلة, الموضوعة في (Related Nodes field)\n\nوأضاف \"في ظل القيود المفروضة على صادرات النفط الإيرانية بسبب الحصار البحري الأميركي، فإن تعطيل الصادرات العراقية يمنح طهران ورقة ضغط إضافية على واشنطن عبر أسواق الطاقة العالمية\".\n\nوتأتي هذه الهجمات في ظل تعثر المحادثات بين واشنطن وطهران، وتكثيف الأخيرة هجماتها في مضيق هرمز ومحيطه، وتتزامن كذلك مع تصاعد التوترات بين الولايات المتحدة وإيران داخل العراق، وسط حملة تشنها بغداد ضد الفصائل الموالية لطهران.\n\nواتهمت طهران واشنطن بالوقوف وراء ضربة بطائرة مسيرة في العراق الإثنين، أسفرت عن مقتل ثلاثة إيرانيين وقيادي في كتائب \"حزب الله\" العراقية المدعومة من إيران، متوعدة بالرد.\n\nوتابع غوبتا أن الهجمات على ناقلات النفط توفر لطهران \"حافزاً إضافياً لممارسة ضغوط اقتصادية على الحكومة العراقية، بهدف الحفاظ على نفوذها السياسي والعسكري داخل العراق\".\n\nومنذ أكتوبر (تشرين الأول) الماضي ارتفعت وتيرة الهجمات على السفن إلى معدل هجوم واحد يومياً، في مقابل هجوم كل ثلاثة أيام سابقاً، وفق مراجعة أجرتها لتقارير الحوادث البحرية.\n\nهجمات إيرانية بصواريخ ومسيرات\n\nونسبت إيران في الأشهر الأخيرة مراراً الأضرار التي تلحق بالسفن في مضيق هرمز إلى اصطدامها بألغام، إلا أن متخصصين وجمعيات تمثل قطاع الشحن رجحوا تعرض السفن لهجمات إيرانية بصواريخ ومسيرات.\n\nوأمس الثلاثاء، أفادت هيئة عمليات التجارة البحرية البريطانية \"يو كاي أم تي أو\" عن إصابة ناقلة للغاز الطبيعي المسال بمقذوف مجهول المصدر على بعد سبعة أميال بحرية جنوب شرقي خورفكان على الساحل الشرقي للإمارات.\n\nوأشارت إلى أن الهجوم تسبب باندلاع \"حريق أخمد لاحقاً\"، مؤكدة سلامة أفراد الطاقم.\n\nوأبلغت الهيئة لاحقاً عن إصابة سفينة شحن بمقذوف مجهول المصدر على بعد 10 أميال بحرية شرق خورفكان، مؤكدة سلامة طاقمها.\n\nوأعلنت شركة قطر لنقل الغاز المحدودة \"ناقلات\" الثلاثاء أن \"ناقلتها للغاز الطبيعي المسال الشمال، المملوكة ملكية مشتركة، تعرضت للإصابة بجسم مجهول أثناء إبحارها في الخليج العربي\".\n\nوقالت في بيان إن السفينة تعرضت لأضرار نتيجة الحادثة، مشيرة إلى أنه \"لم يصب أي من أفراد الطاقم على متن السفينة، ولا يزال تقييم أي تلوث أو تأثير محتمل في البيئة نتيجة للحادثة جارياً\".\n\nويشكل مضيق هرمز محور التوتر بين طهران وواشنطن منذ اندلاع الحرب في الشرق الأوسط إثر ضربات أميركية وإسرائيلية على الجمهورية الإسلامية في أواخر فبراير الماضي.\n\nومذاك، سعت طهران إلى تقييد حركة الملاحة عبر المضيق وإجبار السفن على سلوك مسار تتحكم فيه، وتستهدف بانتظام السفن التي تسلك مساراً آخر تحت حماية أميركية.\n\nورداً على ذلك، فرضت الولايات المتحدة حصاراً بحرياً على الموانئ الإيرانية سعياً إلى خنق الجمهورية الإسلامية اقتصادياً.\n\nإيران تواجه الحصار الأميركي بالذهب: المعدن الأصفر شريان الحياة\n\nإصابة 4 سفن بهجمات قبالة سواحل الإمارات والعراق\n\nترمب عقب لقائه آيزنكوت: \"لا خطة فورية\" في شأن إيران\n\nالمزيد من متابعات\n\n\"كتائب حزب الله\" تدعو سكان محيط السفارة الأميركية ببغداد للابتعاد\n\nانفجار المعارك على حدود السودان مع إثيوبيا وإغلاق معبر القلابات\n\nأهالي قرية صدام \"المقفرة\" يعودون ويطردون الأشباح\n\nروسيا وأوكرانيا تتبادلان الاتهامات بانتهاك هدنة عيد الميلاد\n\n\"كتائب حزب الله\" تدعو سكان محيط السفارة الأميركية ببغداد للابتعاد\n\nكيم جونغ أون يفتتح منتجعا جديدا للتزلج قرب حدود الصين\n\n\"كبرياء وتحامل\" لجاين أوستن في مسلسل بعد 213 عاما\n\nتظاهرات عنيفة في بنغلاديش قبل عودة حسينة المعلنة من الهند\n\nحصاد 2026 الثقافي: أفلام ومسلسلات وكتب وموسيقى\n\nعدد وفيات إيبولا في الكونغو الديمقراطية يتجاوز الـ7 آلاف",
-      "sourceHost": "independentarabia.com",
-      "contentChars": 6845,
-      "arabicRatio": 0.9977,
-      "relevanceNote": "카테고리 전용 검증 미적용",
-      "fetchedAt": "2026-12-27T09:31:27.307Z",
-      "translation": {
-        "status": "COMPLETED",
-        "translationStatus": "COMPLETED",
-        "pipelineVersion": "FULL_TRANSLATION_V1",
-        "method": "ARABIC_TITLE_AND_FULL_TEXT_TO_KOREAN",
-        "sourceContentHash": "18b1212c85ac5fa77ea72d521f121a001be23571c2c968e270048984322602cb",
-        "sourceChars": 6845,
-        "translatedChars": 3898,
-        "fullTranslationGenerated": true,
-        "glossaryVersion": "2026-08-04.1",
-        "glossaryHash": "9af558a5c71f91db253a",
-        "preferredTermsSignature": "4784b9737b0824fdf6e0",
-        "preferredTermsApplied": [
-          "미 중부사령부",
-          "호르무즈 해협",
-          "바그다드"
-        ],
-        "model": "gpt-5.6-luna",
-        "chunkCount": 1,
-        "generatedAt": "2026-12-27T09:37:02.795Z",
-        "titleKo": "미국의 공습으로 오만만의 선박 운항 중단… 이라크 앞바다에서도 공격",
-        "fullTextKo": "미 중부사령부는 해상 봉쇄를 돌파하려 한 파나마 국적의 케이 지호를 공격했고… 전문가들은 유조선 최소 7척을 겨냥한 공격의 배후로 이란을 지목\n\n미국은 이란 항구에 부과한 해상 봉쇄의 일환으로 7월 이후 상선 175척의 항로를 변경시키고 다른 8척의 운항을 중단시켰다. 미 중부사령부\n\n요약\n\n미 중부사령부는 지난 화요일 오만만에서 정밀유도탄을 사용한 공습으로 상선 케이 지호의 운항을 중단시켰다고 발표했다. 파나마 국기를 게양한 이 선박이 지난해 7월부터 이란 항구에 부과된 해상 봉쇄를 반복적으로 돌파하려 했다는 것이 이유다. 이 작전으로 선박 175척의 항로가 변경됐고 다른 8척의 운항이 중단됐다. 이와 동시에 항해 전문가들은 약 일주일 동안 이라크 연안에서 최소 7척의 유조선을 겨냥한 공격의 배후에 이란이 있을 가능성이 크다고 봤다. 이란이 이라크의 석유 수출을 늦춰 워싱턴과 바그다드에 압박 수단으로 활용하려 한다는 것이다.\n\n미군에 따르면 미국 군용기는 지난 화요일 오만만의 한 상선을 공습해 운항을 중단시켰다. 이 선박이 워싱턴이 이란 항구에 부과한 해상 봉쇄를 돌파하려 했기 때문이다.\n\n미 중부사령부는 엑스에 다음과 같이 밝혔다. \"미군은 이달 22일 오만만에서 상선 한 척의 운항을 중단시켰다. 선원들이 이란에 부과된 해상 봉쇄를 반복적으로 돌파하려 했기 때문이다.\"\n\n이어 \"미군 항공기는 파나마 국기를 게양한 케이 지호의 운항을 중단시키기 위해 정밀유도탄을 사용했으며, 이로 인해 선박의 추진 체계가 완전히 마비됐지만 선원들은 아무런 피해를 입지 않았다\"고 설명했다.\n\n지난 2월 28일 이스라엘과 함께 이란을 공격해 아직도 계속되는 전쟁을 촉발한 미국은 이란 항구에 부과한 해상 봉쇄의 일환으로 지난해 7월 이후 상선 175척의 항로를 변경시키고 다른 8척의 운항을 중단시켰다.\n\n이란을 둘러싼 의혹\n\n한편 해상 항해 전문가들은 지난 화요일 프랑스 통신에 최근 이라크 앞바다에서 발생했으며 어느 단체도 책임을 주장하지 않은 선박 공격의 배후에 이란이 있을 가능성이 크다고 밝혔다. 이는 석유 수출과 이라크 정부에 더 큰 압박을 가하려는 테헤란의 시도라는 것이다.\n\n약 일주일 동안 걸프 해역의 북쪽 끝에 위치해 유일한 해상 출구가 호르무즈 해협으로 이어지는 이라크 연안에서 최소 7척의 유조선이 공격을 받았다.\n\n이라크 당국은 아직 공격의 책임 주체를 특정하지 못했다. 그러나 해상 항해 전문가들은 프랑스 통신에 공격의 성격이 이란이 실행한 공격 양상과 일치한다고 밝혔다.\n\n국제독립유조선선주협회 인터탱코의 해상 담당 이사 필립 벨처는 다음과 같이 말했다. \"어느 단체도 공격의 책임을 주장하지 않았지만, 이번 공격은 다른 걸프 지역과 호르무즈 해협에서 목격되는 이란의 해상 운송 공격 양상과 일치한다.\"\n\n영국 해상보안업체 뱅가드의 분석가 배런 굽타도 이 공격의 배후에 이란이 있으며, 이란의 지원을 받는 이라크 민병대는 아니라고 봤다.\n\n지난 화요일 이라크 앞바다에서 선박 두 척이 드론 공격을 받았다.\n\n이라크 보안 소식통은 \"이란 측에서 날아온 드론 두 대\"가 유조선 오필리아1을 타격했다고 밝혔다. 이 선박은 일요일 이라크 앞바다에서 발생한 또 다른 공격 당시 드론 잔해가 떨어졌으며, 해상 운항 추적 사이트 마린 트래픽에 따르면 파나마 국기를 게양하고 있다.\n\n이라크 안보미디어셀은 지난 화요일 오후 12시 36분, 세계시각 오전 9시 36분에 \"엠티 트라이던트 9호가 영해에 있던 중 드론의 공격을 받았다\"고 밝혔다. 마린 트래픽에 따르면 마셜제도 국기를 게양한 이 선박은 조타실 오른쪽을 공격받았다.\n\n안보미디어셀은 현장 조사 결과 \"선박 갑판에서 폭발하지 않은 폭탄으로 추정되는 의심 물체를 발견했다\"며 \"사건의 경위와 책임 주체를 확인하기 위한 조사가 계속되고 있다\"고 강조했다.\n\n워싱턴에 대한 압박 수단\n\n해상 운항 추적 전문업체 케이플러의 무역 위험 분석가 안나 수바시치는 호르무즈 해협에서 수백 킬로미터 떨어진 곳에서 발생한 공격이 이라크의 석유 수출 선적 지점 주변에 눈에 띄게 집중돼 있다고 지적했다.\n\n굽타는 \"이 선박들의 공통점은 이라크 석유 수출 업무와 연관돼 있다는 것\"이라고 밝혔다.\n\n이 부분에는 관련 노드 항목에 배치된 관련 기사가 포함돼 있습니다.\n\n그는 \"미국의 해상 봉쇄로 이란의 석유 수출에 제약이 가해진 상황에서 이라크의 수출을 중단시키는 것은 세계 에너지 시장을 통해 테헤란이 워싱턴에 추가적인 압박 수단을 제공한다\"고 덧붙였다.\n\n이번 공격은 워싱턴과 테헤란 간 협상이 난항을 겪는 가운데 발생했다. 이란은 호르무즈 해협과 그 주변에서 공격을 강화하고 있으며, 바그다드가 테헤란에 우호적인 세력을 상대로 벌이는 작전 속에서 미국과 이란 사이의 이라크 내 긴장이 고조되는 상황과도 맞물려 있다.\n\n테헤란은 월요일 이라크에서 발생한 드론 공격의 배후에 워싱턴이 있다고 비난했다. 이 공격으로 이란인 3명과 이란의 지원을 받는 이라크 카타이브 헤즈볼라의 지휘관 1명이 사망했으며, 테헤란은 보복을 경고했다.\n\n굽타는 유조선 공격이 테헤란에 \"이라크 정부에 경제적 압박을 가해 이라크 내 정치적, 군사적 영향력을 유지하려는 추가적인 동기\"를 제공한다고 덧붙였다.\n\n해상 사고 보고서 검토에 따르면 지난해 10월 이후 선박 공격 빈도는 이전의 사흘에 한 번에서 하루 한 번으로 증가했다.\n\n미사일과 드론을 이용한 이란의 공격\n\n이란은 최근 몇 달 동안 호르무즈 해협에서 선박이 입은 피해를 반복적으로 기뢰와의 충돌 탓으로 돌렸다. 그러나 전문가들과 해운업계를 대표하는 협회들은 선박들이 이란의 미사일과 드론 공격을 받았을 가능성이 크다고 봤다.\n\n지난 화요일 영국 해상무역운영국은 아랍에미리트 동부 해안의 코르파칸에서 남동쪽으로 7해리 떨어진 곳에서 액화천연가스 운반선이 출처를 알 수 없는 발사체에 맞았다고 밝혔다.\n\n영국 해상무역운영국은 공격으로 \"이후 진화된 화재\"가 발생했으며 선원들은 안전하다고 확인했다.\n\n이 기관은 이후 코르파칸에서 동쪽으로 10해리 떨어진 곳에서 화물선이 출처를 알 수 없는 발사체에 맞았다고 추가로 보고했으며, 선원들은 안전하다고 밝혔다.\n\n카타르 가스운송회사 나킬라트는 지난 화요일 \"공동 소유인 액화천연가스 운반선 알시말호가 아라비아만을 항해하던 중 정체불명의 물체에 맞았다\"고 발표했다.\n\n회사는 성명에서 선박이 이 사건으로 피해를 입었다며 \"선박에 타고 있던 선원 중 다친 사람은 없으며, 이번 사건으로 인한 오염이나 환경에 미칠 수 있는 영향에 대한 평가가 아직 진행 중\"이라고 밝혔다.\n\n호르무즈 해협은 지난 2월 말 이슬람공화국에 대한 미국과 이스라엘의 공격으로 중동에서 전쟁이 발발한 이후 테헤란과 워싱턴 간 긴장의 중심이 되고 있다.\n\n그 이후 테헤란은 해협을 통과하는 선박의 운항을 제한하고 선박들이 자신이 통제하는 항로를 이용하도록 압박해 왔으며, 미국의 보호를 받으며 다른 항로를 이용하는 선박들을 정기적으로 공격하고 있다.\n\n이에 대응해 미국은 이슬람공화국을 경제적으로 질식시키기 위해 이란 항구에 해상 봉쇄를 부과했다.\n\n이란은 미국의 봉쇄에 금으로 맞선다. 노란 금속이 생명줄\n\n아랍에미리트와 이라크 연안에서 공격으로 선박 4척 피해\n\n트럼프, 아이젠코트와 회동 후 이란에 대해 \"즉각적인 계획은 없다\"\n\n추가 후속 보도\n\n카타이브 헤즈볼라, 바그다드 미국 대사관 주변 주민들에게 물러날 것을 촉구\n\n에티오피아와 맞닿은 수단 국경에서 전투 발발, 알칼라바트 국경 통로 폐쇄\n\n황량한 사담 마을 주민들이 돌아와 유령을 내쫓다\n\n러시아와 우크라이나, 성탄절 휴전 위반을 두고 상호 비난\n\n카타이브 헤즈볼라, 바그다드 미국 대사관 주변 주민들에게 물러날 것을 촉구\n\n김정은, 중국 국경 인근에서 새 스키 리조트 개장\n\n제인 오스틴의 오만과 편견, 213년 만에 드라마로 제작\n\n인도에서 귀환을 예고한 하시나를 앞두고 방글라데시에서 폭력 시위\n\n2026년 문화 결산. 영화와 드라마, 책과 음악\n\n콩고민주공화국 에볼라 사망자 7천 명 넘어"
-      },
-      "analysis": {
-        "status": "PENDING",
-        "category": "politics",
-        "recommendation": "USER_REVIEW_REQUIRED",
-        "relevanceScore": null,
-        "recommendationReason": ""
-      },
-      "selection": {
-        "selected": false,
-        "reportSection": null,
-        "displayOrder": null,
-        "userNote": ""
-      },
-      "contentHash": "18b1212c85ac5fa77ea72d521f121a001be23571c2c968e270048984322602cb",
-      "contentCheckedAt": "2026-12-27T09:31:27.307Z",
-      "contentChanged": false,
-      "categoryRouting": {
-        "from": "international",
-        "to": "politics",
-        "reason": "이라크가 직접 주체인 외교·정부·전략적 협력",
-        "locked": true,
-        "method": "STRICT_CATEGORY_GATE_V5"
-      },
-      "eventGroup": {
-        "groupId": "event-gdA-wrs1UpPFrJolIx",
-        "representativeArticleId": "discovery-LBkQiRVwSTIwbXWSOCtjUCym",
-        "isRepresentative": true,
-        "memberCount": 1,
-        "duplicateCount": 0
-      },
-      "importance": {
-        "score": 23,
-        "stars": 1,
-        "ratingScale": "0.5_TO_5_STARS",
-        "level": "LOW",
-        "levelKo": "낮음",
-        "reportStatus": "EXCLUDE",
-        "scoringMethod": "CATEGORY_RULES_STAR_V8",
-        "scoredAt": "2026-12-27T09:33:02.266Z",
-        "breakdown": {
-          "nationalImportance": 5,
-          "businessImpact": 0,
-          "politicalImpact": 5,
-          "reportValue": 7,
-          "sourceReliability": 6
-        },
-        "reportPriority": "REFERENCE",
-        "categoryRelevance": "LOW",
-        "businessRelevance": "LOW",
-        "reasonKo": "해당 카테고리의 핵심성·규모·기관 권한·보고서 활용가치를 종합 평가함",
-        "scoringVersion": 9,
-        "scoreFingerprint": "8fd7798c178faaf86199",
-        "ruleScore": 23,
-        "category": "politics",
-        "categoryFloor": 0,
-        "categoryFloorRule": "NONE",
-        "categoryFloorReasonKo": "",
-        "businessFloor": 0,
-        "businessFloorRule": "NONE",
-        "businessFloorReasonKo": "",
-        "floorScore": 0,
-        "floorRule": "NONE",
-        "floorReasonKo": "",
-        "aiScore": null,
-        "aiWeight": 0,
-        "ruleWeight": 1,
-        "aiModel": null,
-        "aiReportPriority": null,
-        "aiReasonKo": "",
-        "aiBreakdown": null
-      }
     },
     {
       "schemaVersion": "1.0",
@@ -27786,9 +27365,9 @@
       "contentChanged": true,
       "processingReused": false,
       "categoryRouting": {
-        "from": "international",
+        "from": "security",
         "to": "security",
-        "reason": "이라크 직접 연관 양자 안보·군사·국경·테러 대응",
+        "reason": "이라크 내 테러·치안·바그다드 시위 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       },
@@ -29954,9 +29533,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -38117,9 +37696,9 @@
       "contentChanged": true,
       "processingReused": false,
       "categoryRouting": {
-        "from": "international",
+        "from": "politics",
         "to": "politics",
-        "reason": "이라크가 직접 주체인 외교·정부·전략적 협력",
+        "reason": "이라크 정치·정부·의회 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       },
@@ -39112,9 +38691,9 @@
       "contentChanged": true,
       "processingReused": false,
       "categoryRouting": {
-        "from": "international",
+        "from": "politics",
         "to": "politics",
-        "reason": "이라크가 직접 주체인 외교·정부·전략적 협력",
+        "reason": "이라크 정치·정부·의회 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       },
@@ -42431,9 +42010,9 @@
       "contentCheckedAt": "2026-12-27T09:31:35.380Z",
       "contentChanged": false,
       "categoryRouting": {
-        "from": "international",
+        "from": "politics",
         "to": "politics",
-        "reason": "이라크가 직접 주체인 외교·정부·전략적 협력",
+        "reason": "이라크 정치·정부·의회 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       },
@@ -49232,9 +48811,9 @@
       "contentChanged": false,
       "processingReused": true,
       "categoryRouting": {
-        "from": "international",
+        "from": "economy",
         "to": "economy",
-        "reason": "이라크 직접 연관 양자 경제·투자·무역·에너지·교통 협력",
+        "reason": "이라크 경제·건설·투자 직접 관련",
         "locked": true,
         "method": "STRICT_CATEGORY_GATE_V5"
       }
@@ -62372,14 +61951,14 @@
   },
   "iraqScopeGate": {
     "method": "EXACT_ARABIC_TOKEN_SCOPE_V3",
-    "before": 488,
-    "retained": 484,
-    "excluded": 4,
+    "before": 435,
+    "retained": 435,
+    "excluded": 0,
     "leadChars": 2200,
     "primaryForeignLeadChars": 900
   },
   "eventGrouping": {
-    "groupCount": 393,
+    "groupCount": 390,
     "duplicateGroupCount": 33,
     "duplicateArticleCount": 42,
     "maxHours": 72,
